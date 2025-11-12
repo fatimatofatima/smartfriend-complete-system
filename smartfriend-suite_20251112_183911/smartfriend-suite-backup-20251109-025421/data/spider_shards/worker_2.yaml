@@ -1,0 +1,24 @@
+allow_domains:
+- docs.python.org
+- fastapi.tiangolo.com
+- pydantic-docs.helpmanual.io
+- www.sqlalchemy.org
+- www.sqlite.org
+- requests.readthedocs.io
+data_dir: /opt/smartfriend-suite/data
+db_path: /opt/smartfriend-suite/data/spider_shards/worker_2.db
+exclude_patterns:
+- \.zip$
+- \.tar\.gz$
+- \.(png|jpg|jpeg|gif)$
+follow_same_domain_only: true
+include_patterns: []
+max_depth: 2
+max_pages: 200
+rate_limit_per_sec: 1.0
+respect_robots: true
+seeds:
+- https://pydantic-docs.helpmanual.io/
+suite_root: /opt/smartfriend-suite
+timeout_sec: 15
+user_agent: SmartFriendSpider/1.0

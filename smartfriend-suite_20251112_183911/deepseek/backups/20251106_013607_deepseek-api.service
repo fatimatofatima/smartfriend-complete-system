@@ -1,0 +1,18 @@
+[Unit]
+Description=DeepSeek SmartFriend API (FastAPI 0.0.0.0:8000)
+After=network.target
+
+[Service]
+Type=simple
+User=deepseek
+WorkingDirectory=/opt/deepseek
+EnvironmentFile=/opt/deepseek/.env
+ExecStart=/opt/deepseek/venv/bin/python /opt/deepseek/smartfriend_ultimate.py
+Restart=always
+RestartSec=3
+StandardOutput=append:/opt/deepseek/logs/api.out.log
+StandardError=append:/opt/deepseek/logs/api.err.log
+LimitNOFILE=65535
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,22 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+ENV/
+# node
+node_modules/
+dist/
+build/
+# env/secrets
+.env
+*.env
+secure/
+*.seed
+token.seed
+# caches
+.cache/
+.mypy_cache/
+pytest_cache/
+# misc
+*.log

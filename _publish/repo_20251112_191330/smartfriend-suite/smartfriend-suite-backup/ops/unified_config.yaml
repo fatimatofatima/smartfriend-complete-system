@@ -1,0 +1,30 @@
+server:
+  host: "127.0.0.1"
+  port: 8210
+  reload: false
+  workers: 2
+
+database:
+  path: "/opt/smartfriend-suite/data/smartfriend_unified.db"
+  timeout: 30
+
+search:
+  hybrid_weights:
+    bm25: 0.6
+    vector: 0.4
+  max_results: 10
+  similarity_threshold: 0.7
+
+memory:
+  types: ["episodic", "semantic", "preference"]
+  default_importance: 0.5
+  decay_days: 30
+
+ollama:
+  base_url: "http://localhost:11434"
+  model: "llama2"
+  timeout: 60
+
+logging:
+  level: "INFO"
+  file: "/var/log/smartfriend/unified_api.log"

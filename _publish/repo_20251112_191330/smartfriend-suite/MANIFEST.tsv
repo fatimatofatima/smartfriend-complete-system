@@ -1,0 +1,1852 @@
+MANIFEST.tsv	2025-11-12 18:40	0
+Makefile	2025-11-08 08:56	493
+SECRET_REPORT.txt	2025-11-12 18:39	15003
+SmartFrind_Miracle/config/miracle.conf	2025-11-08 05:33	204
+_gists_import/src/188be43f55f6c7f771dfd9d638850c60/188be43f55f6c7f771dfd9d638850c60-main/smart_friend_v2.py	2025-11-08 04:55	29416
+_gists_import/src/20a3c0550c0f25fb1c2a8923635af11e/20a3c0550c0f25fb1c2a8923635af11e-main/smartfriend_ultimate.py	2025-11-08 04:55	31889
+_gists_import/src/21853c59b9f89548a98c6713b591b4dc/21853c59b9f89548a98c6713b591b4dc-main/smart_friend_full.py	2025-11-08 04:55	68
+_gists_import/src/2299d88d586922b6058fe13ebdb25cac/2299d88d586922b6058fe13ebdb25cac-main/smart_friend_v26_enhanced.py	2025-11-08 04:55	22028
+_gists_import/src/2f6ee3491ebfe28838f5005bdfe22c54/2f6ee3491ebfe28838f5005bdfe22c54-main/sf_fix_logging.py	2025-11-08 04:55	1259
+_gists_import/src/3cab504f45e9c9bcf8f4d1521095b0b8/3cab504f45e9c9bcf8f4d1521095b0b8-main/snap_live_countdown.py	2025-11-08 04:56	3679
+_gists_import/src/8125476fdbf330478babb483ea4f14bc/8125476fdbf330478babb483ea4f14bc-main/smartfriend_factory.py	2025-11-08 04:55	24189
+_gists_import/src/abb26fec0fbf2e79b4b5aa5da5f9efc0/abb26fec0fbf2e79b4b5aa5da5f9efc0-main/smart_friend_v26_complete.py	2025-11-08 04:55	26851
+_gists_import/src/cc74167cc1ec951b9064d97a6dfd61dc/cc74167cc1ec951b9064d97a6dfd61dc-main/smartfriend_unified_v8.py	2025-11-08 04:55	48000
+_gists_import/src/f35760cd291d6b6c8d83ddd2b1a51bf6/f35760cd291d6b6c8d83ddd2b1a51bf6-main/patch_api_include.py	2025-11-08 04:55	1509
+_staging/أرشيف 5/Copy of app/api.py	2025-11-07 06:37	7053
+_staging/أرشيف 5/Copy of app/api/main.py	2025-11-07 06:39	1142
+_staging/أرشيف 5/Copy of app/asgi_cma_proxy.py	2025-11-07 06:37	1919
+_staging/أرشيف 5/Copy of app/asgi_gateway.py	2025-11-07 06:37	2176
+_staging/أرشيف 5/Copy of app/asgi_main.py	2025-11-07 06:39	326
+_staging/أرشيف 5/Copy of app/asgi_safe.py	2025-11-07 06:37	232
+_staging/أرشيف 5/Copy of app/bin/envwatch.py	2025-11-07 06:37	508
+_staging/أرشيف 5/Copy of app/bin/reflector.py	2025-11-07 06:37	828
+_staging/أرشيف 5/Copy of app/bot.py	2025-11-07 06:39	3780
+_staging/أرشيف 5/Copy of app/core.py	2025-11-07 06:37	7492
+_staging/أرشيف 5/Copy of app/healthcheck.py	2025-11-07 06:39	381
+_staging/أرشيف 5/Copy of app/memory_store.py	2025-11-07 06:37	9656
+_staging/أرشيف 5/Copy of app/monitor.py	2025-11-07 06:39	1193
+_staging/أرشيف 5/Copy of app/persistent_memory.py	2025-11-07 06:39	6273
+_staging/أرشيف 5/Copy of app/run_api.sh	2025-11-07 06:39	91
+_staging/أرشيف 5/Copy of app/smartfrind/__init__.py	2025-11-07 06:38	13
+_staging/أرشيف 5/Copy of app/smartfrind/admin_dashboard.py	2025-11-07 06:38	2940
+_staging/أرشيف 5/Copy of app/smartfrind/advanced_gateway.py	2025-11-07 06:39	1374
+_staging/أرشيف 5/Copy of app/smartfrind/advanced_memory.py	2025-11-07 06:38	9467
+_staging/أرشيف 5/Copy of app/smartfrind/ai_model.py	2025-11-07 06:39	2302
+_staging/أرشيف 5/Copy of app/smartfrind/api.py	2025-11-07 06:38	3598
+_staging/أرشيف 5/Copy of app/smartfrind/api_unified.py	2025-11-07 06:39	3965
+_staging/أرشيف 5/Copy of app/smartfrind/api_v31.py	2025-11-07 06:38	5532
+_staging/أرشيف 5/Copy of app/smartfrind/asgi.py	2025-11-07 06:38	511
+_staging/أرشيف 5/Copy of app/smartfrind/bot.py	2025-11-07 06:39	993
+_staging/أرشيف 5/Copy of app/smartfrind/cleaner.py	2025-11-07 06:38	568
+_staging/أرشيف 5/Copy of app/smartfrind/compat_proxy.py	2025-11-07 06:38	1161
+_staging/أرشيف 5/Copy of app/smartfrind/config.py	2025-11-07 06:38	345
+_staging/أرشيف 5/Copy of app/smartfrind/config_unified.py	2025-11-07 06:39	935
+_staging/أرشيف 5/Copy of app/smartfrind/core.py	2025-11-07 06:38	1578
+_staging/أرشيف 5/Copy of app/smartfrind/core_stub.py	2025-11-07 06:38	296
+_staging/أرشيف 5/Copy of app/smartfrind/db.py	2025-11-07 06:37	742
+_staging/أرشيف 5/Copy of app/smartfrind/enhanced_gateway.py	2025-11-07 06:38	832
+_staging/أرشيف 5/Copy of app/smartfrind/enhanced_memory_fixed.py	2025-11-07 06:38	9465
+_staging/أرشيف 5/Copy of app/smartfrind/envmap.py	2025-11-07 06:39	1028
+_staging/أرشيف 5/Copy of app/smartfrind/etl.py	2025-11-07 06:38	1090
+_staging/أرشيف 5/Copy of app/smartfrind/exec_agent.py	2025-11-07 06:39	2846
+_staging/أرشيف 5/Copy of app/smartfrind/execsafe.py	2025-11-07 06:38	550
+_staging/أرشيف 5/Copy of app/smartfrind/fetcher.py	2025-11-07 06:37	357
+_staging/أرشيف 5/Copy of app/smartfrind/gateway.py	2025-11-07 06:38	8121
+_staging/أرشيف 5/Copy of app/smartfrind/gateway_complete.py	2025-11-07 06:39	5118
+_staging/أرشيف 5/Copy of app/smartfrind/gateway_enhanced.py	2025-11-07 06:38	3206
+_staging/أرشيف 5/Copy of app/smartfrind/gateway_secure.py	2025-11-07 06:37	8299
+_staging/أرشيف 5/Copy of app/smartfrind/gateway_simple.py	2025-11-07 06:39	3784
+_staging/أرشيف 5/Copy of app/smartfrind/gateway_with_memory.py	2025-11-07 06:39	1645
+_staging/أرشيف 5/Copy of app/smartfrind/health.py	2025-11-07 06:38	300
+_staging/أرشيف 5/Copy of app/smartfrind/importer.py	2025-11-07 06:37	2289
+_staging/أرشيف 5/Copy of app/smartfrind/ingest.py	2025-11-07 06:38	1286
+_staging/أرشيف 5/Copy of app/smartfrind/ivs.py	2025-11-07 06:37	1861
+_staging/أرشيف 5/Copy of app/smartfrind/learn.py	2025-11-07 06:37	855
+_staging/أرشيف 5/Copy of app/smartfrind/learning_v31.py	2025-11-07 06:37	5664
+_staging/أرشيف 5/Copy of app/smartfrind/llm.py	2025-11-07 06:38	1029
+_staging/أرشيف 5/Copy of app/smartfrind/llm_provider.py	2025-11-07 06:39	7625
+_staging/أرشيف 5/Copy of app/smartfrind/logging_conf.py	2025-11-07 06:39	952
+_staging/أرشيف 5/Copy of app/smartfrind/logging_conf_fixed.py	2025-11-07 06:39	1259
+_staging/أرشيف 5/Copy of app/smartfrind/logic.py	2025-11-07 06:38	1958
+_staging/أرشيف 5/Copy of app/smartfrind/memory.py	2025-11-07 06:38	940
+_staging/أرشيف 5/Copy of app/smartfrind/memory_api.py	2025-11-07 06:37	530
+_staging/أرشيف 5/Copy of app/smartfrind/memory_limiter.py	2025-11-07 06:37	1819
+_staging/أرشيف 5/Copy of app/smartfrind/memory_store.py	2025-11-07 06:38	884
+_staging/أرشيف 5/Copy of app/smartfrind/memory_system.py	2025-11-07 06:38	3240
+_staging/أرشيف 5/Copy of app/smartfrind/memory_v31.py	2025-11-07 06:38	5651
+_staging/أرشيف 5/Copy of app/smartfrind/mems.py	2025-11-07 06:38	1316
+_staging/أرشيف 5/Copy of app/smartfrind/metrics.py	2025-11-07 06:37	303
+_staging/أرشيف 5/Copy of app/smartfrind/minimal_gateway.py	2025-11-07 06:39	330
+_staging/أرشيف 5/Copy of app/smartfrind/models.py	2025-11-07 06:38	1418
+_staging/أرشيف 5/Copy of app/smartfrind/modules/awareness.py	2025-11-07 06:37	850
+_staging/أرشيف 5/Copy of app/smartfrind/modules/cognition.py	2025-11-07 06:37	501
+_staging/أرشيف 5/Copy of app/smartfrind/modules/short_memory.py	2025-11-07 06:37	356
+_staging/أرشيف 5/Copy of app/smartfrind/monitor.py	2025-11-07 06:39	4926
+_staging/أرشيف 5/Copy of app/smartfrind/online_learner.py	2025-11-07 06:39	425
+_staging/أرشيف 5/Copy of app/smartfrind/rag.py	2025-11-07 06:38	661
+_staging/أرشيف 5/Copy of app/smartfrind/rag_fix.py	2025-11-07 06:37	3325
+_staging/أرشيف 5/Copy of app/smartfrind/reflector.py	2025-11-07 06:38	689
+_staging/أرشيف 5/Copy of app/smartfrind/retrieve.py	2025-11-07 06:37	1941
+_staging/أرشيف 5/Copy of app/smartfrind/router.py	2025-11-07 06:39	2150
+_staging/أرشيف 5/Copy of app/smartfrind/runner_service.py	2025-11-07 06:37	814
+_staging/أرشيف 5/Copy of app/smartfrind/sandbox.py	2025-11-07 06:38	883
+_staging/أرشيف 5/Copy of app/smartfrind/security.py	2025-11-07 06:37	1701
+_staging/أرشيف 5/Copy of app/smartfrind/semantic.py	2025-11-07 06:38	1400
+_staging/أرشيف 5/Copy of app/smartfrind/simple_gateway.py	2025-11-07 06:37	833
+_staging/أرشيف 5/Copy of app/smartfrind/simple_memory.py	2025-11-07 06:39	5922
+_staging/أرشيف 5/Copy of app/smartfrind/skill_router.py	2025-11-07 06:38	1247
+_staging/أرشيف 5/Copy of app/smartfrind/smart_memory.py	2025-11-07 06:38	1502
+_staging/أرشيف 5/Copy of app/smartfrind/smartfrind_app.py	2025-11-07 06:38	4439
+_staging/أرشيف 5/Copy of app/smartfrind/start_unified.py	2025-11-07 06:39	541
+_staging/أرشيف 5/Copy of app/smartfrind/state.py	2025-11-07 06:38	1195
+_staging/أرشيف 5/Copy of app/smartfrind/telebot.py	2025-11-07 06:38	3578
+_staging/أرشيف 5/Copy of app/smartfrind/trainer.py	2025-11-07 06:38	1014
+_staging/أرشيف 5/Copy of app/smartfrind/unified_ai.py	2025-11-07 06:38	751
+_staging/أرشيف 5/Copy of app/smartfrind/vector.py	2025-11-07 06:39	1172
+_staging/أرشيف 5/Copy of app/smartfrind/vector_store.py	2025-11-07 06:39	734
+_staging/أرشيف 5/Copy of app/smartfrind/web_client.py	2025-11-07 06:39	497
+_staging/أرشيف 5/Copy of app/smartfrind/web_rag.py	2025-11-07 06:39	1140
+_staging/أرشيف 5/Copy of app/smartfrind_api.py	2025-11-07 06:37	1579
+_staging/أرشيف 5/Copy of app/smartfrind_bot.py	2025-11-07 06:37	1437
+_staging/أرشيف 5/learner/net_learner.py	2025-11-07 06:38	8062
+_staging/أرشيف 5/qa_sidecar.py	2025-11-07 06:37	3767
+_staging/أرشيف 5/run.sh	2025-11-07 06:38	441
+_staging/أرشيف 4/Copy of Copy of sf_ultimate_integration.sh	2025-11-04 02:35	27588
+_staging/أرشيف 4/Copy of Copy of smartfriend_factory.py	2025-11-04 02:33	24189
+_staging/أرشيف 4/Copy of app.py	2025-11-04 02:32	800
+_staging/أرشيف 4/Copy of bin/bot-singleton.sh	2025-11-04 02:40	306
+_staging/أرشيف 4/Copy of bin/health.sh	2025-11-04 02:40	543
+_staging/أرشيف 4/Copy of bin/kill-bot-dupes.sh	2025-11-04 02:40	146
+_staging/أرشيف 4/Copy of bin/migrate_db.py	2025-11-04 02:40	2899
+_staging/أرشيف 4/Copy of bin/sem_migrate.py	2025-11-04 02:40	453
+_staging/أرشيف 4/Copy of bin/smartfrind-backup.sh	2025-11-04 02:40	971
+_staging/أرشيف 4/Copy of bin/smartfrind-guard.sh	2025-11-04 02:40	614
+_staging/أرشيف 4/Copy of bin/token-keeper.sh	2025-11-04 02:40	622
+_staging/أرشيف 4/Copy of sf_all_in_one_ultimate.sh	2025-11-04 02:35	21909
+_staging/أرشيف 4/Copy of sf_finish_all.sh	2025-11-04 02:35	12152
+_staging/أرشيف 4/Copy of sf_fix_live_100.sh	2025-11-04 02:35	9222
+_staging/أرشيف 4/Copy of sf_mem_llm_integrate.sh	2025-11-04 02:27	10449
+_staging/أرشيف 4/Copy of sf_token_keeper_patch.sh	2025-11-04 02:35	3340
+_staging/أرشيف 4/Copy of sf_ultimate_integration.sh	2025-11-04 02:27	27588
+_staging/أرشيف 4/Copy of sf_update_integrate_all_final.sh	2025-11-04 02:35	18752
+_staging/أرشيف 4/Copy of smart_friend_v26_complete.py	2025-11-04 02:32	26851
+_staging/أرشيف 4/Copy of smartfriend_factory.py	2025-11-04 02:32	24189
+_staging/أرشيف 4/Copy of smartfrind_delta_fix.sh	2025-11-04 02:34	3436
+_staging/أرشيف 4/Copy of smartfrind_fixpack.sh	2025-11-04 02:34	5312
+_staging/أرشيف 4/Copy of smartfrind_reconcile.sh	2025-11-04 02:35	3970
+_staging/أرشيف 4/__MACOSX/Copy of bin/._bot-singleton.sh	2025-11-04 02:40	212
+_staging/أرشيف 4/__MACOSX/Copy of bin/._health.sh	2025-11-04 02:40	212
+_staging/أرشيف 4/__MACOSX/Copy of bin/._kill-bot-dupes.sh	2025-11-04 02:40	212
+_staging/أرشيف 4/__MACOSX/Copy of bin/._migrate_db.py	2025-11-04 02:40	212
+_staging/أرشيف 4/__MACOSX/Copy of bin/._sem_migrate.py	2025-11-04 02:40	212
+_staging/أرشيف 4/__MACOSX/Copy of bin/._smartfrind-backup.sh	2025-11-04 02:40	212
+_staging/أرشيف 4/__MACOSX/Copy of bin/._smartfrind-guard.sh	2025-11-04 02:40	212
+_staging/أرشيف 4/__MACOSX/Copy of bin/._token-keeper.sh	2025-11-04 02:40	212
+_staging/أرشيف 4/__MACOSX/app/._api.py	2025-11-04 02:41	212
+_staging/أرشيف 4/__MACOSX/app/._bot.py	2025-11-04 02:42	212
+_staging/أرشيف 4/__MACOSX/app/._core.py	2025-11-04 02:41	212
+_staging/أرشيف 4/__MACOSX/app/._healthcheck.py	2025-11-04 02:42	212
+_staging/أرشيف 4/__MACOSX/app/._memory_store.py	2025-11-04 02:41	212
+_staging/أرشيف 4/__MACOSX/app/._monitor.py	2025-11-04 02:42	212
+_staging/أرشيف 4/__MACOSX/app/._persistent_memory.py	2025-11-04 02:42	212
+_staging/أرشيف 4/__MACOSX/app/._run_api.sh	2025-11-04 02:42	212
+_staging/أرشيف 4/__MACOSX/app/._smartfrind_api.py	2025-11-04 02:41	212
+_staging/أرشيف 4/__MACOSX/app/._smartfrind_bot.py	2025-11-04 02:41	212
+_staging/أرشيف 4/__MACOSX/app/smartfrind/.___init__.py	2025-11-04 02:41	212
+_staging/أرشيف 4/__MACOSX/app/smartfrind/._api.py	2025-11-04 02:41	212
+_staging/أرشيف 4/__MACOSX/app/smartfrind/._bot.py	2025-11-04 02:42	212
+_staging/أرشيف 4/__MACOSX/app/smartfrind/._core.py	2025-11-04 02:41	212
+_staging/أرشيف 4/__MACOSX/app/smartfrind/._db.py	2025-11-04 02:41	212
+_staging/أرشيف 4/__MACOSX/app/smartfrind/._etl.py	2025-11-04 02:41	212
+_staging/أرشيف 4/__MACOSX/app/smartfrind/._health.py	2025-11-04 02:41	212
+_staging/أرشيف 4/__MACOSX/app/smartfrind/._llm_provider.py	2025-11-04 02:42	212
+_staging/أرشيف 4/__MACOSX/app/smartfrind/._logging_conf.py	2025-11-04 02:42	212
+_staging/أرشيف 4/__MACOSX/app/smartfrind/._logic.py	2025-11-04 02:41	212
+_staging/أرشيف 4/__MACOSX/app/smartfrind/._memory.py	2025-11-04 02:41	212
+_staging/أرشيف 4/__MACOSX/app/smartfrind/._models.py	2025-11-04 02:41	212
+_staging/أرشيف 4/__MACOSX/app/smartfrind/._monitor.py	2025-11-04 02:42	212
+_staging/أرشيف 4/__MACOSX/app/smartfrind/._runner_service.py	2025-11-04 02:41	212
+_staging/أرشيف 4/__MACOSX/app/smartfrind/._sandbox.py	2025-11-04 02:41	212
+_staging/أرشيف 4/__MACOSX/app/smartfrind/._security.py	2025-11-04 02:41	212
+_staging/أرشيف 4/__MACOSX/app/smartfrind/._semantic.py	2025-11-04 02:41	212
+_staging/أرشيف 4/__MACOSX/app/smartfrind/._smartfrind_app.py	2025-11-04 02:41	212
+_staging/أرشيف 4/__MACOSX/app/smartfrind/._vector.py	2025-11-04 02:42	212
+_staging/أرشيف 4/__MACOSX/app/smartfrind/modules/._awareness.py	2025-11-04 02:41	212
+_staging/أرشيف 4/__MACOSX/app/smartfrind/modules/._cognition.py	2025-11-04 02:41	212
+_staging/أرشيف 4/__MACOSX/app/smartfrind/modules/._short_memory.py	2025-11-04 02:41	212
+_staging/أرشيف 4/app.py	2025-11-04 02:31	800
+_staging/أرشيف 4/app/api.py	2025-11-04 02:41	7053
+_staging/أرشيف 4/app/bot.py	2025-11-04 02:42	3780
+_staging/أرشيف 4/app/core.py	2025-11-04 02:41	7492
+_staging/أرشيف 4/app/healthcheck.py	2025-11-04 02:42	381
+_staging/أرشيف 4/app/memory_store.py	2025-11-04 02:41	9656
+_staging/أرشيف 4/app/monitor.py	2025-11-04 02:42	1193
+_staging/أرشيف 4/app/persistent_memory.py	2025-11-04 02:42	6273
+_staging/أرشيف 4/app/run_api.sh	2025-11-04 02:42	91
+_staging/أرشيف 4/app/smartfrind/__init__.py	2025-11-04 02:41	60
+_staging/أرشيف 4/app/smartfrind/api.py	2025-11-04 02:41	4828
+_staging/أرشيف 4/app/smartfrind/bot.py	2025-11-04 02:42	993
+_staging/أرشيف 4/app/smartfrind/core.py	2025-11-04 02:41	2526
+_staging/أرشيف 4/app/smartfrind/db.py	2025-11-04 02:41	790
+_staging/أرشيف 4/app/smartfrind/etl.py	2025-11-04 02:41	1090
+_staging/أرشيف 4/app/smartfrind/health.py	2025-11-04 02:41	300
+_staging/أرشيف 4/app/smartfrind/llm_provider.py	2025-11-04 02:42	7625
+_staging/أرشيف 4/app/smartfrind/logging_conf.py	2025-11-04 02:42	618
+_staging/أرشيف 4/app/smartfrind/logic.py	2025-11-04 02:41	1958
+_staging/أرشيف 4/app/smartfrind/memory.py	2025-11-04 02:41	4089
+_staging/أرشيف 4/app/smartfrind/models.py	2025-11-04 02:41	1418
+_staging/أرشيف 4/app/smartfrind/modules/awareness.py	2025-11-04 02:41	850
+_staging/أرشيف 4/app/smartfrind/modules/cognition.py	2025-11-04 02:41	501
+_staging/أرشيف 4/app/smartfrind/modules/short_memory.py	2025-11-04 02:41	356
+_staging/أرشيف 4/app/smartfrind/monitor.py	2025-11-04 02:42	4926
+_staging/أرشيف 4/app/smartfrind/runner_service.py	2025-11-04 02:41	776
+_staging/أرشيف 4/app/smartfrind/sandbox.py	2025-11-04 02:41	931
+_staging/أرشيف 4/app/smartfrind/security.py	2025-11-04 02:41	1701
+_staging/أرشيف 4/app/smartfrind/semantic.py	2025-11-04 02:41	1400
+_staging/أرشيف 4/app/smartfrind/smartfrind_app.py	2025-11-04 02:41	4439
+_staging/أرشيف 4/app/smartfrind/vector.py	2025-11-04 02:42	1172
+_staging/أرشيف 4/app/smartfrind_api.py	2025-11-04 02:41	1579
+_staging/أرشيف 4/app/smartfrind_bot.py	2025-11-04 02:41	1437
+_staging/أرشيف 4/check_smart_friend.py	2025-11-04 02:31	6924
+_staging/أرشيف 4/final_token_fix.sh	2025-11-04 02:32	2334
+_staging/أرشيف 4/final_token_update.sh	2025-11-04 02:33	1174
+_staging/أرشيف 4/fix_permissions_and_token.sh	2025-11-04 02:32	1461
+_staging/أرشيف 4/fix_token_now.sh	2025-11-04 02:32	1019
+_staging/أرشيف 4/memory_manager.py	2025-11-04 02:30	3073
+_staging/أرشيف 4/requirements.final.txt	2025-11-04 02:41	100
+_staging/أرشيف 4/requirements.txt	2025-11-04 02:41	152
+_staging/أرشيف 4/requirements_fixed.txt	2025-11-04 02:40	120
+_staging/أرشيف 4/setup_smartfrind_a2z.sh	2025-11-04 02:34	12052
+_staging/أرشيف 4/setup_smartfrind_all.sh	2025-11-04 02:34	12926
+_staging/أرشيف 4/sf_all_in_one_ultimate.sh	2025-11-04 02:27	21909
+_staging/أرشيف 4/sf_finish_all.sh	2025-11-04 02:27	12152
+_staging/أرشيف 4/sf_fix_live_100.sh	2025-11-04 02:27	9222
+_staging/أرشيف 4/sf_go_live_gate.sh	2025-11-04 02:27	5748
+_staging/أرشيف 4/sf_mem_llm_integrate.sh	2025-11-04 02:26	10449
+_staging/أرشيف 4/sf_token_keeper_fix.sh	2025-11-04 02:32	5639
+_staging/أرشيف 4/sf_token_keeper_patch.sh	2025-11-04 02:32	3340
+_staging/أرشيف 4/sf_ultimate_integration.sh	2025-11-04 02:26	27588
+_staging/أرشيف 4/sf_update_integrate_all_final.sh	2025-11-04 02:27	18752
+_staging/أرشيف 4/smart_friend_full.py	2025-11-04 02:31	68
+_staging/أرشيف 4/smart_friend_v2.py	2025-11-04 02:31	29416
+_staging/أرشيف 4/smart_friend_v26_complete.py	2025-11-04 02:31	26851
+_staging/أرشيف 4/smart_friend_v26_enhanced.py	2025-11-04 02:31	22028
+_staging/أرشيف 4/smart_memory_upgrade.sh	2025-11-04 02:27	51
+_staging/أرشيف 4/smart_spider.py	2025-11-04 02:30	10650
+_staging/أرشيف 4/smartfriend_factory.py	2025-11-04 02:31	24189
+_staging/أرشيف 4/smartfriend_ultimate.py	2025-11-04 02:33	31889
+_staging/أرشيف 4/smartfriend_unified_v8.py	2025-11-04 02:33	48000
+_staging/أرشيف 4/smartfrind-delta.sh	2025-11-04 02:34	791
+_staging/أرشيف 4/smartfrind-setup.sh	2025-11-04 02:34	1431
+_staging/أرشيف 4/smartfrind_check.sh	2025-11-04 02:34	4656
+_staging/أرشيف 4/smartfrind_delta_fix.sh	2025-11-04 02:34	3436
+_staging/أرشيف 4/smartfrind_fix_now.sh	2025-11-04 02:35	3835
+_staging/أرشيف 4/smartfrind_fix_v2.sh	2025-11-04 02:35	4996
+_staging/أرشيف 4/smartfrind_fixpack.sh	2025-11-04 02:34	5312
+_staging/أرشيف 4/smartfrind_hotfix.sh	2025-11-04 02:35	3924
+_staging/أرشيف 4/smartfrind_hotfix_units.sh	2025-11-04 02:35	4475
+_staging/أرشيف 4/smartfrind_reconcile.sh	2025-11-04 02:32	3970
+apps/__init__.py	2025-11-10 17:36	0
+apps/advanced-forensics/Dockerfile	2025-11-01 13:30	738
+apps/advanced-forensics/requirements.txt	2025-11-01 07:18	60
+apps/advanced-steganalysis/Dockerfile	2025-11-01 13:30	551
+apps/advanced-steganalysis/requirements.txt	2025-11-01 07:18	60
+apps/advanced_memory.py	2025-11-11 04:58	6546
+apps/ai-reporting/Dockerfile	2025-11-01 13:30	551
+apps/ai-reporting/requirements.txt	2025-11-01 07:18	60
+apps/alert-manager/Dockerfile	2025-11-01 13:30	481
+apps/alert-manager/requirements.txt	2025-11-01 07:18	60
+apps/anomaly-detector/Dockerfile	2025-11-01 13:30	551
+apps/anomaly-detector/requirements.txt	2025-11-01 07:18	60
+apps/anti-anti-forensics/Dockerfile	2025-11-01 13:30	551
+apps/anti-anti-forensics/requirements.txt	2025-11-01 07:18	60
+apps/api-gateway/Dockerfile	2025-11-01 13:30	551
+apps/api-gateway/requirements.txt	2025-11-01 07:18	60
+apps/asr-engine/Dockerfile	2025-11-01 15:53	537
+apps/asr-engine/requirements.txt	2025-11-01 15:53	149
+apps/audit-logger/Dockerfile	2025-11-01 13:30	180
+apps/audit-logger/requirements.txt	2025-11-01 09:41	43
+apps/backup-manager/Dockerfile	2025-11-01 13:30	551
+apps/backup-manager/requirements.txt	2025-11-01 07:18	60
+apps/behavior-analytics/Dockerfile	2025-11-01 13:30	180
+apps/behavior-analytics/requirements.txt	2025-11-01 09:43	57
+apps/behavioral-analytics/Dockerfile	2025-11-01 13:30	206
+apps/behavioral-analytics/requirements.txt	2025-11-01 09:25	86
+apps/behavioral-patterns/Dockerfile	2025-11-01 13:30	551
+apps/behavioral-patterns/requirements.txt	2025-11-01 07:18	60
+apps/blockchain-analyzer/Dockerfile	2025-11-01 13:30	551
+apps/blockchain-analyzer/requirements.txt	2025-11-01 07:18	60
+apps/bot-admin/Dockerfile	2025-11-01 13:30	435
+apps/bot-admin/requirements.txt	2025-11-01 07:18	60
+apps/bot-nextwin/Dockerfile	2025-11-01 13:30	452
+apps/bot-nextwin/requirements.txt	2025-11-01 07:18	60
+apps/case-manager/Dockerfile	2025-11-01 13:30	551
+apps/case-manager/requirements.txt	2025-11-01 07:18	60
+apps/chain-custody-verifier/Dockerfile	2025-11-01 13:30	481
+apps/chain-custody-verifier/requirements.txt	2025-11-01 07:18	60
+apps/chain-of-custody-manager/Dockerfile	2025-11-01 13:30	551
+apps/chain-of-custody-manager/requirements.txt	2025-11-01 07:18	60
+apps/cloud-forensics/Dockerfile	2025-11-01 13:30	551
+apps/cloud-forensics/requirements.txt	2025-11-01 07:18	60
+apps/collaborative-analysis/Dockerfile	2025-11-01 13:30	481
+apps/collaborative-analysis/requirements.txt	2025-11-01 07:18	60
+apps/compliance-checker/Dockerfile	2025-11-01 13:30	481
+apps/compliance-checker/requirements.txt	2025-11-01 07:18	60
+apps/correlation-engine/Dockerfile	2025-11-01 13:30	206
+apps/correlation-engine/requirements.txt	2025-11-01 07:45	77
+apps/correlation/Dockerfile	2025-11-01 13:30	214
+apps/correlation/requirements.txt	2025-11-01 13:28	76
+apps/criminal-profiler/Dockerfile	2025-11-01 13:30	551
+apps/criminal-profiler/requirements.txt	2025-11-01 07:18	60
+apps/data-export-service/Dockerfile	2025-11-01 13:30	551
+apps/data-export-service/requirements.txt	2025-11-01 07:18	60
+apps/deception-detector/Dockerfile	2025-11-01 13:30	551
+apps/deception-detector/requirements.txt	2025-11-01 07:18	60
+apps/deepfake-detector/Dockerfile	2025-11-01 13:30	551
+apps/deepfake-detector/requirements.txt	2025-11-01 07:18	60
+apps/digital-archiver/Dockerfile	2025-11-01 13:30	481
+apps/digital-archiver/requirements.txt	2025-11-01 07:18	60
+apps/embed-search/Dockerfile	2025-11-01 13:30	180
+apps/embed-search/requirements.txt	2025-11-01 09:41	43
+apps/error-aggregator/Dockerfile	2025-11-01 13:30	551
+apps/error-aggregator/requirements.txt	2025-11-01 07:18	60
+apps/evidence-tracker/Dockerfile	2025-11-01 13:30	180
+apps/evidence-tracker/requirements.txt	2025-11-01 09:41	43
+apps/evidence-uploader/Dockerfile	2025-11-01 13:30	254
+apps/evidence-uploader/requirements.txt	2025-11-01 09:01	73
+apps/external-integration/Dockerfile	2025-11-01 13:30	481
+apps/external-integration/requirements.txt	2025-11-01 07:18	60
+apps/face-engine/Dockerfile	2025-11-01 13:30	180
+apps/face-engine/requirements.txt	2025-11-01 09:41	43
+apps/feedback-api/Dockerfile	2025-11-01 13:30	551
+apps/feedback-api/requirements.txt	2025-11-01 07:18	60
+apps/ffactory/simple_api.py	2025-11-09 10:46	609
+apps/ffactory/simple_vision.py	2025-11-09 07:25	509
+apps/ffactory/vision_api.py	2025-11-09 07:07	946
+apps/filters/filter_api.py	2025-11-10 15:59	411
+apps/frontend-dashboard/Dockerfile	2025-11-01 13:30	551
+apps/frontend-dashboard/nginx.conf	2025-11-01 02:07	1546
+apps/frontend-dashboard/requirements.txt	2025-11-01 07:18	60
+apps/geospatial-tracker/Dockerfile	2025-11-01 13:30	551
+apps/geospatial-tracker/requirements.txt	2025-11-01 07:18	60
+apps/graph-writer/Dockerfile	2025-11-01 13:30	370
+apps/graph-writer/requirements.txt	2025-11-01 07:18	60
+apps/hashset-service/Dockerfile	2025-11-01 16:02	418
+apps/hashset-service/requirements.txt	2025-11-01 16:02	72
+apps/ingest-gateway/Dockerfile	2025-11-01 13:30	382
+apps/ingest-gateway/requirements.txt	2025-11-01 07:18	60
+apps/ingest-service/Dockerfile	2025-11-01 13:30	551
+apps/ingest-service/requirements.txt	2025-11-01 07:18	60
+apps/ingest-worker/Dockerfile	2025-11-01 13:30	535
+apps/ingest-worker/requirements.txt	2025-11-01 07:18	60
+apps/integrity-monitor/Dockerfile	2025-11-01 13:30	551
+apps/integrity-monitor/requirements.txt	2025-11-01 07:18	60
+apps/intrusion-detector/Dockerfile	2025-11-01 13:30	552
+apps/intrusion-detector/requirements.txt	2025-11-01 07:18	60
+apps/investigation-api/Dockerfile	2025-11-01 13:30	551
+apps/investigation-api/requirements.txt	2025-11-01 07:18	60
+apps/iot-forensics/Dockerfile	2025-11-01 13:30	551
+apps/iot-forensics/requirements.txt	2025-11-01 07:18	60
+apps/language-processor/Dockerfile	2025-11-01 13:30	370
+apps/language-processor/requirements.txt	2025-11-01 07:18	60
+apps/learning/learn_api.py	2025-11-10 16:34	34
+apps/linguistic-analysis/Dockerfile	2025-11-01 13:30	551
+apps/linguistic-analysis/requirements.txt	2025-11-01 07:18	60
+apps/media-analyzer/Dockerfile	2025-11-01 13:30	459
+apps/media-analyzer/requirements.txt	2025-11-01 07:18	60
+apps/media-forensics-pro/Dockerfile	2025-11-01 13:30	551
+apps/media-forensics-pro/requirements.txt	2025-11-01 07:18	60
+apps/media-forensics/Dockerfile	2025-11-01 16:02	382
+apps/media-forensics/requirements.txt	2025-11-01 16:02	159
+apps/medical-forensics/Dockerfile	2025-11-01 13:30	551
+apps/medical-forensics/requirements.txt	2025-11-01 07:18	60
+apps/memory-forensics/Dockerfile	2025-11-01 13:30	551
+apps/memory-forensics/requirements.txt	2025-11-01 07:18	60
+apps/memory_api.py	2025-11-11 04:45	1955
+apps/memory_store.py	2025-11-11 02:07	110
+apps/mobile-forensics/Dockerfile	2025-11-01 13:30	551
+apps/mobile-forensics/requirements.txt	2025-11-01 07:18	60
+apps/mobility-analytics/Dockerfile	2025-11-01 13:30	206
+apps/mobility-analytics/requirements.txt	2025-11-01 09:25	86
+apps/network-mapper/Dockerfile	2025-11-01 13:30	551
+apps/network-mapper/requirements.txt	2025-11-01 07:18	60
+apps/neural-core/Dockerfile	2025-11-01 15:53	266
+apps/neural-core/requirements.txt	2025-11-08 06:49	200
+apps/nlp/Dockerfile	2025-11-01 13:30	214
+apps/nlp/requirements.txt	2025-11-01 13:28	93
+apps/ocr-engine/Dockerfile	2025-11-01 13:30	180
+apps/ocr-engine/requirements.txt	2025-11-01 09:41	43
+apps/orchestrator/Dockerfile	2025-11-01 13:30	551
+apps/orchestrator/requirements.txt	2025-11-01 07:18	60
+apps/predictive-analytics/Dockerfile	2025-11-01 13:30	551
+apps/predictive-analytics/requirements.txt	2025-11-01 07:18	60
+apps/quantum-security/Dockerfile	2025-11-01 13:30	551
+apps/quantum-security/requirements.txt	2025-11-01 07:18	60
+apps/real-time-dashboard/Dockerfile	2025-11-01 13:30	481
+apps/real-time-dashboard/requirements.txt	2025-11-01 07:18	60
+apps/relationship-intel/Dockerfile	2025-11-01 15:52	323
+apps/relationship-intel/requirements.txt	2025-11-01 15:52	99
+apps/relationship-risk/Dockerfile	2025-11-01 13:30	206
+apps/relationship-risk/requirements.txt	2025-11-01 09:25	86
+apps/report-generator/Dockerfile	2025-11-01 13:30	551
+apps/report-generator/requirements.txt	2025-11-01 07:18	60
+apps/risk-analyzer/Dockerfile	2025-11-01 13:30	370
+apps/risk-analyzer/requirements.txt	2025-11-01 07:18	60
+apps/smartfriend-api/main.py	2025-11-09 00:36	3156
+apps/social-analyzer/Dockerfile	2025-11-01 13:30	551
+apps/social-analyzer/requirements.txt	2025-11-01 07:18	60
+apps/social-archive/Dockerfile	2025-11-01 15:51	206
+apps/social-archive/requirements.txt	2025-11-01 15:51	101
+apps/social-correlator/Dockerfile	2025-11-01 15:51	206
+apps/social-correlator/requirements.txt	2025-11-01 15:51	132
+apps/social-intelligence/Dockerfile	2025-11-01 13:30	551
+apps/social-intelligence/requirements.txt	2025-11-01 07:18	60
+apps/social-linker/Dockerfile	2025-11-01 15:51	206
+apps/social-linker/requirements.txt	2025-11-01 15:51	51
+apps/status-unifier/Dockerfile	2025-11-01 13:30	411
+apps/status-unifier/requirements.txt	2025-11-01 07:18	60
+apps/telegram-bots/Dockerfile	2025-11-01 13:30	551
+apps/telegram-bots/requirements.txt	2025-11-01 07:18	60
+apps/telegram/bot.py	2025-11-09 01:26	3200
+apps/temporal-forensics/Dockerfile	2025-11-01 13:30	551
+apps/temporal-forensics/requirements.txt	2025-11-01 07:18	60
+apps/threat-intelligence/Dockerfile	2025-11-01 13:30	551
+apps/threat-intelligence/requirements.txt	2025-11-01 07:18	60
+apps/triage/Dockerfile	2025-11-01 13:30	370
+apps/triage/requirements.txt	2025-11-01 07:18	60
+apps/unified/asgi_gateway_ref.py	2025-11-10 15:59	2176
+apps/unified/hybrid_api.py	2025-11-09 01:36	4064
+apps/unified/hybrid_api_enhanced.py	2025-11-09 02:14	4679
+apps/unified/smartfriend_unified_v8.py	2025-11-10 17:34	4577
+apps/unified/unified_api.py	2025-11-11 04:27	6048
+apps/unified/web_dashboard.py	2025-11-09 01:04	1897
+apps/video-metadata/Dockerfile	2025-11-01 15:51	344
+apps/video-metadata/requirements.txt	2025-11-01 15:51	54
+apps/video-prober/Dockerfile	2025-11-01 13:30	344
+apps/video-prober/requirements.txt	2025-11-01 09:01	43
+apps/vision-engine/Dockerfile	2025-11-01 16:02	505
+apps/vision-engine/requirements.txt	2025-11-01 16:02	113
+apps/web/web_dashboard.py	2025-11-10 16:34	34
+apps/zero-trust-enforcer/Dockerfile	2025-11-01 13:30	551
+apps/zero-trust-enforcer/requirements.txt	2025-11-01 07:18	60
+backups/20251110_172833/data/spider_shards/worker0.yaml	2025-11-08 09:07	623
+backups/20251110_172833/data/spider_shards/worker1.yaml	2025-11-08 09:07	626
+backups/20251110_172833/data/spider_shards/worker2.yaml	2025-11-08 09:07	621
+backups/20251110_172833/data/spider_shards/worker3.yaml	2025-11-08 09:07	621
+backups/20251110_172833/data/spider_shards/worker4.yaml	2025-11-08 09:07	621
+backups/20251110_172833/data/spider_shards/worker5.yaml	2025-11-08 09:07	621
+backups/20251110_172833/data/spider_shards/worker_0.yaml	2025-11-08 10:35	467
+backups/20251110_172833/data/spider_shards/worker_1.yaml	2025-11-08 10:35	470
+backups/20251110_172833/data/spider_shards/worker_2.yaml	2025-11-08 09:48	570
+backups/20251110_172833/data/spider_shards/worker_3.yaml	2025-11-08 09:48	561
+backups/20251110_172833/data/spider_shards/worker_4.yaml	2025-11-08 09:48	566
+backups/20251110_172833/data/spider_shards/worker_5.yaml	2025-11-08 09:48	566
+bin/keyrotate.sh	2025-11-10 16:36	649
+bots/api_unified.py	2025-11-11 02:04	139
+bots/app/api.py	2025-11-11 02:04	7053
+bots/app/api/main.py	2025-11-11 02:04	1142
+bots/app/asgi_cma_proxy.py	2025-11-11 02:04	1919
+bots/app/asgi_gateway.py	2025-11-11 02:04	2176
+bots/app/asgi_main.py	2025-11-11 02:04	326
+bots/app/asgi_safe.py	2025-11-11 02:04	232
+bots/app/bin/envwatch.py	2025-11-11 02:04	508
+bots/app/bin/reflector.py	2025-11-11 02:04	828
+bots/app/bot.py	2025-11-11 02:04	3780
+bots/app/core.py	2025-11-11 02:04	7492
+bots/app/healthcheck.py	2025-11-11 02:04	381
+bots/app/memory_store.py	2025-11-11 02:04	9656
+bots/app/monitor.py	2025-11-11 02:04	1193
+bots/app/persistent_memory.py	2025-11-11 02:04	6273
+bots/app/run_api.sh	2025-11-11 02:04	91
+bots/app/smartfrind/__init__.py	2025-11-11 02:04	13
+bots/app/smartfrind/admin_dashboard.py	2025-11-11 02:04	2940
+bots/app/smartfrind/advanced_gateway.py	2025-11-11 02:04	1374
+bots/app/smartfrind/advanced_memory.py	2025-11-11 02:04	9467
+bots/app/smartfrind/ai_learning_gateway.py	2025-11-11 02:04	20321
+bots/app/smartfrind/ai_model.py	2025-11-11 02:04	2302
+bots/app/smartfrind/api.py	2025-11-11 02:04	6085
+bots/app/smartfrind/api_unified.py	2025-11-11 02:04	3965
+bots/app/smartfrind/api_v31.py	2025-11-11 02:04	5532
+bots/app/smartfrind/arabic_fixed.py	2025-11-11 02:04	2803
+bots/app/smartfrind/arabic_processor.py	2025-11-11 02:04	3416
+bots/app/smartfrind/asgi.py	2025-11-11 02:04	511
+bots/app/smartfrind/ask_api.py	2025-11-11 02:04	2260
+bots/app/smartfrind/ask_api_v2.py	2025-11-11 02:04	3642
+bots/app/smartfrind/ask_compat.py	2025-11-11 02:04	4206
+bots/app/smartfrind/aware_router.py	2025-11-11 02:04	943
+bots/app/smartfrind/aware_routes.py	2025-11-11 02:04	3883
+bots/app/smartfrind/bot.py	2025-11-11 02:04	993
+bots/app/smartfrind/cleaner.py	2025-11-11 02:04	568
+bots/app/smartfrind/client_util.py	2025-11-11 02:04	634
+bots/app/smartfrind/compat_proxy.py	2025-11-11 02:04	1161
+bots/app/smartfrind/config.py	2025-11-11 02:04	345
+bots/app/smartfrind/config_unified.py	2025-11-11 02:04	935
+bots/app/smartfrind/core.py	2025-11-11 02:04	1578
+bots/app/smartfrind/core_stub.py	2025-11-11 02:04	296
+bots/app/smartfrind/db.py	2025-11-11 02:04	742
+bots/app/smartfrind/db_migrate.py	2025-11-11 02:04	1620
+bots/app/smartfrind/enhanced_gateway.py	2025-11-11 02:04	6621
+bots/app/smartfrind/enhanced_memory_fixed.py	2025-11-11 02:04	9465
+bots/app/smartfrind/envmap.py	2025-11-11 02:04	1028
+bots/app/smartfrind/etl.py	2025-11-11 02:04	1090
+bots/app/smartfrind/exec_agent.py	2025-11-11 02:04	2846
+bots/app/smartfrind/execsafe.py	2025-11-11 02:04	550
+bots/app/smartfrind/fetcher.py	2025-11-11 02:04	357
+bots/app/smartfrind/final_gateway.py	2025-11-11 02:04	3350
+bots/app/smartfrind/fix_db.py	2025-11-11 02:04	1699
+bots/app/smartfrind/fix_memory_db.py	2025-11-11 02:04	2480
+bots/app/smartfrind/fix_search.py	2025-11-11 02:04	6946
+bots/app/smartfrind/fix_unified_gateway.py	2025-11-11 02:04	1087
+bots/app/smartfrind/friendship.py	2025-11-11 02:04	4213
+bots/app/smartfrind/gateway.py	2025-11-11 02:04	9379
+bots/app/smartfrind/gateway_complete.py	2025-11-11 02:04	5118
+bots/app/smartfrind/gateway_enhanced.py	2025-11-11 02:04	3206
+bots/app/smartfrind/gateway_local.py	2025-11-11 02:04	3315
+bots/app/smartfrind/gateway_secure.py	2025-11-11 02:04	3789
+bots/app/smartfrind/gateway_simple.py	2025-11-11 02:04	3784
+bots/app/smartfrind/gateway_with_memory.py	2025-11-11 02:04	1645
+bots/app/smartfrind/health.py	2025-11-11 02:04	300
+bots/app/smartfrind/hybrid_search.py	2025-11-11 02:04	587
+bots/app/smartfrind/importer.py	2025-11-11 02:04	2289
+bots/app/smartfrind/ingest.py	2025-11-11 02:04	1286
+bots/app/smartfrind/ingest_agent.py	2025-11-11 02:04	6742
+bots/app/smartfrind/ingest_links.py	2025-11-11 02:04	3544
+bots/app/smartfrind/ingest_v1.py	2025-11-11 02:04	4804
+bots/app/smartfrind/ivs.py	2025-11-11 02:04	1861
+bots/app/smartfrind/language_router.py	2025-11-11 02:04	1982
+bots/app/smartfrind/learn.py	2025-11-11 02:04	855
+bots/app/smartfrind/learning_v31.py	2025-11-11 02:04	5664
+bots/app/smartfrind/llm.py	2025-11-11 02:04	1029
+bots/app/smartfrind/llm_provider.py	2025-11-11 02:04	7625
+bots/app/smartfrind/logging_conf.py	2025-11-11 02:04	952
+bots/app/smartfrind/logging_conf_fixed.py	2025-11-11 02:04	1259
+bots/app/smartfrind/logic.py	2025-11-11 02:04	1958
+bots/app/smartfrind/memory.py	2025-11-11 02:04	940
+bots/app/smartfrind/memory_api.py	2025-11-11 02:04	530
+bots/app/smartfrind/memory_aware.py	2025-11-11 02:04	4870
+bots/app/smartfrind/memory_limiter.py	2025-11-11 02:04	1819
+bots/app/smartfrind/memory_store.py	2025-11-11 02:04	884
+bots/app/smartfrind/memory_system.py	2025-11-11 02:04	3240
+bots/app/smartfrind/memory_v31.py	2025-11-11 02:04	5651
+bots/app/smartfrind/mems.py	2025-11-11 02:04	1316
+bots/app/smartfrind/metrics.py	2025-11-11 02:04	303
+bots/app/smartfrind/minimal_gateway.py	2025-11-11 02:04	330
+bots/app/smartfrind/models.py	2025-11-11 02:04	1418
+bots/app/smartfrind/modules/awareness.py	2025-11-11 02:04	850
+bots/app/smartfrind/modules/cognition.py	2025-11-11 02:04	501
+bots/app/smartfrind/modules/short_memory.py	2025-11-11 02:04	356
+bots/app/smartfrind/monitor.py	2025-11-11 02:04	4926
+bots/app/smartfrind/online_learner.py	2025-11-11 02:04	425
+bots/app/smartfrind/rag.py	2025-11-11 02:04	661
+bots/app/smartfrind/rag_fix.py	2025-11-11 02:04	3325
+bots/app/smartfrind/reflector.py	2025-11-11 02:04	689
+bots/app/smartfrind/retrieve.py	2025-11-11 02:04	1941
+bots/app/smartfrind/router.py	2025-11-11 02:04	2150
+bots/app/smartfrind/runner_service.py	2025-11-11 02:04	814
+bots/app/smartfrind/sandbox.py	2025-11-11 02:04	883
+bots/app/smartfrind/security.py	2025-11-11 02:04	1701
+bots/app/smartfrind/semantic.py	2025-11-11 02:04	1400
+bots/app/smartfrind/simple_gateway.py	2025-11-11 02:04	8001
+bots/app/smartfrind/simple_memory.py	2025-11-11 02:04	5645
+bots/app/smartfrind/skill_router.py	2025-11-11 02:04	1247
+bots/app/smartfrind/smart_memory.py	2025-11-11 02:04	1502
+bots/app/smartfrind/smartfrind_app.py	2025-11-11 02:04	4439
+bots/app/smartfrind/stable_gateway.py	2025-11-11 02:04	3965
+bots/app/smartfrind/start_unified.py	2025-11-11 02:04	541
+bots/app/smartfrind/state.py	2025-11-11 02:04	1195
+bots/app/smartfrind/super_simple.py	2025-11-11 02:04	648
+bots/app/smartfrind/telebot.py	2025-11-11 02:04	3578
+bots/app/smartfrind/trainer.py	2025-11-11 02:04	1014
+bots/app/smartfrind/ultra_simple.py	2025-11-11 02:04	961
+bots/app/smartfrind/unified_ai.py	2025-11-11 02:04	751
+bots/app/smartfrind/unified_gateway.py	2025-11-11 02:04	10640
+bots/app/smartfrind/unified_gateway_simple.py	2025-11-11 02:04	2836
+bots/app/smartfrind/upgraded_gateway.py	2025-11-11 02:04	3121
+bots/app/smartfrind/vector.py	2025-11-11 02:04	1172
+bots/app/smartfrind/vector_store.py	2025-11-11 02:04	734
+bots/app/smartfrind/web_client.py	2025-11-11 02:04	497
+bots/app/smartfrind/web_rag.py	2025-11-11 02:04	1140
+bots/app/smartfrind_api.py	2025-11-11 02:04	1579
+bots/app/smartfrind_bot.py	2025-11-11 02:04	1437
+bots/auto_evolution.py	2025-11-11 02:04	4253
+bots/bin/bot-singleton.sh	2025-11-11 02:04	306
+bots/bin/db_backup.sh	2025-11-11 02:04	286
+bots/bin/health.sh	2025-11-11 02:04	543
+bots/bin/healthcheck.sh	2025-11-11 02:04	437
+bots/bin/kill-bot-dupes.sh	2025-11-11 02:04	146
+bots/bin/migrate_db.py	2025-11-11 02:04	2899
+bots/bin/pack.sh	2025-11-11 02:04	975
+bots/bin/port_guard.sh	2025-11-11 02:04	1502
+bots/bin/sem_migrate.py	2025-11-11 02:04	453
+bots/bin/sf_guard.sh	2025-11-11 02:04	833
+bots/bin/smartfrind-api.sh	2025-11-11 02:04	227
+bots/bin/smartfrind-backup.sh	2025-11-11 02:04	971
+bots/bin/smartfrind-core.sh	2025-11-11 02:04	310
+bots/bin/smartfrind-guard.sh	2025-11-11 02:04	614
+bots/bin/token-keeper.sh	2025-11-11 02:04	622
+bots/bin/token_restore.sh	2025-11-11 02:04	507
+bots/bin/token_set.sh	2025-11-11 02:04	1908
+bots/build_knowledge_base.py	2025-11-11 02:04	6500
+bots/cma/sync/cma_sync.py	2025-11-11 02:04	4468
+bots/cma/sync/run.sh	2025-11-11 02:04	441
+bots/common_bot_base.py	2025-11-11 02:06	1803
+bots/conscious_bot.py	2025-11-11 02:06	835
+bots/continuous_evolution.sh	2025-11-11 02:04	603
+bots/continuous_learning.sh	2025-11-11 02:04	879
+bots/daily_crawl.sh	2025-11-11 02:04	226
+bots/daily_spider.sh	2025-11-11 02:04	569
+bots/download_additional_sources.sh	2025-11-11 02:04	2967
+bots/download_sources.sh	2025-11-11 02:04	5702
+bots/fix_and_setup.sh	2025-11-11 02:04	1083
+bots/identity_system.py	2025-11-11 02:04	4770
+bots/interactive_learning.py	2025-11-11 02:04	11785
+bots/learn_from_curriculum.py	2025-11-11 02:04	18642
+bots/learn_from_premium_sources.py	2025-11-11 02:04	18658
+bots/learn_from_specific_urls.py	2025-11-11 02:04	10668
+bots/learner/net_learner.py	2025-11-11 02:04	8062
+bots/main_bot.py	2025-11-11 04:27	3855
+bots/policy.yaml	2025-11-11 02:04	264
+bots/process_sources.py	2025-11-11 02:04	7901
+bots/qa/qa_sidecar.py	2025-11-11 02:04	3767
+bots/quick_init.py	2025-11-11 02:04	3310
+bots/quick_spider.py	2025-11-11 02:04	2379
+bots/requirements.final.txt	2025-11-11 02:04	100
+bots/requirements.txt	2025-11-11 02:04	140
+bots/requirements_fixed.txt	2025-11-11 02:04	120
+bots/scripts/smart_backup.sh	2025-11-11 02:04	2305
+bots/setup_cron.sh	2025-11-11 02:04	524
+bots/smart_deploy.sh	2025-11-11 02:04	15195
+bots/smart_spider.py	2025-11-11 02:04	5113
+bots/smartfactory_bot.py	2025-11-11 02:06	513
+bots/smartfrind/advanced_gateway.py	2025-11-11 02:04	558
+bots/smartfrind/ai_gateway.py	2025-11-11 02:04	535
+bots/smartfrind/unified_system.py	2025-11-11 02:04	131
+bots/smartfrind_bot.py	2025-11-11 02:06	1357
+bots/smartfrind_bot_v2.py	2025-11-11 02:06	7906
+bots/start_gateway.sh	2025-11-11 02:04	159
+bots/start_service.sh	2025-11-11 02:04	270
+bots/start_unified.py	2025-11-11 02:04	121
+bots/telegram_audit_bot.py	2025-11-11 02:06	728
+bots/telegram_bot.py	2025-11-11 02:06	5164
+bots/telegram_fix.py	2025-11-11 02:04	1015
+bots/test_spider.sh	2025-11-11 02:04	785
+bots/transfer_data.py	2025-11-11 02:04	4743
+bots/update_knowledge.sh	2025-11-11 02:04	668
+bots/web/docker-compose.yml	2025-11-11 02:06	386
+cognitive_system/brain/learn.py	2025-11-09 03:52	3832
+cognitive_system/brain/learn_promote.py	2025-11-09 04:15	689
+cognitive_system/brain/quality_filter.py	2025-11-09 03:52	3311
+cognitive_system/brain/self_monitor.py	2025-11-09 03:40	1719
+cognitive_system/consciousness/self_awareness.py	2025-11-09 04:32	1498
+cognitive_system/skills/hybrid_api_bridge.py	2025-11-09 03:29	1696
+comprehensive_project_scan.sh	2025-11-10 16:54	9532
+config/miracle.conf	2025-11-08 05:33	204
+core/memory.py	2025-11-09 05:32	1081
+data/neo4j/dbms/auth.ini	2025-11-11 18:39	150
+data/postgres/pg_hba.conf	2025-11-11 18:39	5743
+data/postgres/pg_ident.conf	2025-11-11 18:39	2640
+data/postgres/postgresql.auto.conf	2025-11-11 18:39	88
+data/postgres/postgresql.conf	2025-11-11 18:39	29762
+data/spider_shards/worker0.yaml	2025-11-08 09:07	623
+data/spider_shards/worker1.yaml	2025-11-08 09:07	626
+data/spider_shards/worker2.yaml	2025-11-08 09:07	621
+data/spider_shards/worker3.yaml	2025-11-08 09:07	621
+data/spider_shards/worker4.yaml	2025-11-08 09:07	621
+data/spider_shards/worker5.yaml	2025-11-08 09:07	621
+data/spider_shards/worker_0.yaml	2025-11-08 10:35	467
+data/spider_shards/worker_1.yaml	2025-11-08 10:35	470
+data/spider_shards/worker_2.yaml	2025-11-08 09:48	570
+data/spider_shards/worker_3.yaml	2025-11-08 09:48	561
+data/spider_shards/worker_4.yaml	2025-11-08 09:48	566
+data/spider_shards/worker_5.yaml	2025-11-08 09:48	566
+data/warehouse/pg_hba.conf	2025-10-30 06:14	5743
+data/warehouse/pg_ident.conf	2025-10-30 06:14	2640
+data/warehouse/postgresql.auto.conf	2025-10-30 06:14	88
+data/warehouse/postgresql.conf	2025-10-30 06:14	29770
+deepseek/backups/20251106_013240_deepseek-api.service	2025-11-06 01:33	457
+deepseek/backups/20251106_013240_deepseek-factory.service	2025-11-06 01:33	464
+deepseek/backups/20251106_013240_deepseek-watch.service	2025-11-06 01:33	355
+deepseek/backups/20251106_013607_deepseek-api.service	2025-11-06 01:36	458
+deepseek/backups/20251106_013607_deepseek-factory.service	2025-11-06 01:36	464
+deepseek/backups/20251106_013607_deepseek-watch.service	2025-11-06 01:36	355
+docs/setup_docs.py	2025-11-11 04:45	2234
+engineering_seed/.ruff.toml	2025-11-09 04:32	82
+engineering_seed/mypy.ini	2025-11-09 04:32	132
+engineering_seed/pytest.ini	2025-11-09 04:32	52
+engineering_seed/skill_template.py	2025-11-09 04:32	396
+engineering_seed/tests/test_skill_template.py	2025-11-09 04:32	253
+factory/__init__.py	2025-11-10 17:36	0
+factory/advanced_analyzer.py	2025-11-11 04:27	3069
+factory/apps/advanced-forensics/Dockerfile	2025-11-11 02:06	738
+factory/apps/advanced-forensics/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/advanced-forensics/main.py	2025-11-11 02:06	1720
+factory/apps/advanced-forensics/requirements.txt	2025-11-11 02:06	60
+factory/apps/advanced-steganalysis/Dockerfile	2025-11-11 02:06	551
+factory/apps/advanced-steganalysis/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/advanced-steganalysis/main.py	2025-11-11 02:06	1720
+factory/apps/advanced-steganalysis/requirements.txt	2025-11-11 02:06	60
+factory/apps/ai-reporting/Dockerfile	2025-11-11 02:06	551
+factory/apps/ai-reporting/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/ai-reporting/main.py	2025-11-11 02:06	1720
+factory/apps/ai-reporting/reporting.py	2025-11-11 02:06	693
+factory/apps/ai-reporting/requirements.txt	2025-11-11 02:06	60
+factory/apps/alert-manager/Dockerfile	2025-11-11 02:06	481
+factory/apps/alert-manager/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/alert-manager/main.py	2025-11-11 02:06	1720
+factory/apps/alert-manager/requirements.txt	2025-11-11 02:06	60
+factory/apps/anomaly-detector/Dockerfile	2025-11-11 02:06	551
+factory/apps/anomaly-detector/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/anomaly-detector/main.py	2025-11-11 02:06	1720
+factory/apps/anomaly-detector/requirements.txt	2025-11-11 02:06	60
+factory/apps/anti-anti-forensics/Dockerfile	2025-11-11 02:06	551
+factory/apps/anti-anti-forensics/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/anti-anti-forensics/main.py	2025-11-11 02:06	1720
+factory/apps/anti-anti-forensics/requirements.txt	2025-11-11 02:06	60
+factory/apps/api-gateway/Dockerfile	2025-11-11 02:06	551
+factory/apps/api-gateway/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/api-gateway/main.py	2025-11-11 02:06	1720
+factory/apps/api-gateway/requirements.txt	2025-11-11 02:06	60
+factory/apps/asr-engine/Dockerfile	2025-11-11 02:06	537
+factory/apps/asr-engine/app.py	2025-11-11 02:06	3045
+factory/apps/asr-engine/asr_service.py	2025-11-11 02:06	361
+factory/apps/asr-engine/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/asr-engine/main.py	2025-11-11 02:06	547
+factory/apps/asr-engine/requirements.txt	2025-11-11 02:06	149
+factory/apps/audit-logger/Dockerfile	2025-11-11 02:06	180
+factory/apps/audit-logger/app.py	2025-11-11 02:06	92
+factory/apps/audit-logger/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/audit-logger/main.py	2025-11-11 02:06	1720
+factory/apps/audit-logger/requirements.txt	2025-11-11 02:06	43
+factory/apps/backup-manager/Dockerfile	2025-11-11 02:06	551
+factory/apps/backup-manager/backup_manager.py	2025-11-11 02:06	993
+factory/apps/backup-manager/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/backup-manager/main.py	2025-11-11 02:06	1720
+factory/apps/backup-manager/requirements.txt	2025-11-11 02:06	60
+factory/apps/backup-manager/run.sh	2025-11-11 02:06	80
+factory/apps/behavior-analytics/Dockerfile	2025-11-11 02:06	180
+factory/apps/behavior-analytics/app.py	2025-11-11 02:06	96
+factory/apps/behavior-analytics/requirements.txt	2025-11-11 02:06	57
+factory/apps/behavioral-analytics/Dockerfile	2025-11-11 02:06	206
+factory/apps/behavioral-analytics/alert_system.py	2025-11-11 02:06	4574
+factory/apps/behavioral-analytics/app.py	2025-11-11 02:06	2270
+factory/apps/behavioral-analytics/detection_engine.py	2025-11-11 02:06	5803
+factory/apps/behavioral-analytics/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/behavioral-analytics/main.py	2025-11-11 02:06	1720
+factory/apps/behavioral-analytics/ontology.py	2025-11-11 02:06	958
+factory/apps/behavioral-analytics/requirements.txt	2025-11-11 02:06	86
+factory/apps/behavioral-patterns/Dockerfile	2025-11-11 02:06	551
+factory/apps/behavioral-patterns/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/behavioral-patterns/main.py	2025-11-11 02:06	1720
+factory/apps/behavioral-patterns/requirements.txt	2025-11-11 02:06	60
+factory/apps/blockchain-analyzer/Dockerfile	2025-11-11 02:06	551
+factory/apps/blockchain-analyzer/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/blockchain-analyzer/main.py	2025-11-11 02:06	1720
+factory/apps/blockchain-analyzer/requirements.txt	2025-11-11 02:06	60
+factory/apps/bot-admin/Dockerfile	2025-11-11 02:06	435
+factory/apps/bot-admin/bot.py	2025-11-11 02:06	1723
+factory/apps/bot-admin/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/bot-admin/main.py	2025-11-11 02:06	1720
+factory/apps/bot-admin/requirements.txt	2025-11-11 02:06	60
+factory/apps/bot-nextwin/Dockerfile	2025-11-11 02:06	452
+factory/apps/bot-nextwin/bot.py	2025-11-11 02:06	2202
+factory/apps/bot-nextwin/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/bot-nextwin/main.py	2025-11-11 02:06	1720
+factory/apps/bot-nextwin/requirements.txt	2025-11-11 02:06	60
+factory/apps/case-manager/Dockerfile	2025-11-11 02:06	551
+factory/apps/case-manager/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/case-manager/main.py	2025-11-11 02:06	1720
+factory/apps/case-manager/requirements.txt	2025-11-11 02:06	60
+factory/apps/chain-custody-verifier/Dockerfile	2025-11-11 02:06	481
+factory/apps/chain-custody-verifier/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/chain-custody-verifier/main.py	2025-11-11 02:06	1720
+factory/apps/chain-custody-verifier/requirements.txt	2025-11-11 02:06	60
+factory/apps/chain-of-custody-manager/Dockerfile	2025-11-11 02:06	551
+factory/apps/chain-of-custody-manager/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/chain-of-custody-manager/main.py	2025-11-11 02:06	1720
+factory/apps/chain-of-custody-manager/requirements.txt	2025-11-11 02:06	60
+factory/apps/cloud-forensics/Dockerfile	2025-11-11 02:06	551
+factory/apps/cloud-forensics/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/cloud-forensics/main.py	2025-11-11 02:06	1720
+factory/apps/cloud-forensics/requirements.txt	2025-11-11 02:06	60
+factory/apps/collaborative-analysis/Dockerfile	2025-11-11 02:06	481
+factory/apps/collaborative-analysis/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/collaborative-analysis/main.py	2025-11-11 02:06	1720
+factory/apps/collaborative-analysis/requirements.txt	2025-11-11 02:06	60
+factory/apps/compliance-checker/Dockerfile	2025-11-11 02:06	481
+factory/apps/compliance-checker/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/compliance-checker/main.py	2025-11-11 02:06	1720
+factory/apps/compliance-checker/requirements.txt	2025-11-11 02:06	60
+factory/apps/correlation-engine/Dockerfile	2025-11-11 02:06	206
+factory/apps/correlation-engine/app.py	2025-11-11 02:06	4451
+factory/apps/correlation-engine/correlation_service.py	2025-11-11 02:06	9670
+factory/apps/correlation-engine/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/correlation-engine/engine.py	2025-11-11 02:06	636
+factory/apps/correlation-engine/main.py	2025-11-11 02:06	4892
+factory/apps/correlation-engine/requirements.txt	2025-11-11 02:06	77
+factory/apps/correlation-engine/start.sh	2025-11-11 02:06	583
+factory/apps/correlation/Dockerfile	2025-11-11 02:06	214
+factory/apps/correlation/main.py	2025-11-11 02:06	522
+factory/apps/correlation/requirements.txt	2025-11-11 02:06	76
+factory/apps/criminal-profiler/Dockerfile	2025-11-11 02:06	551
+factory/apps/criminal-profiler/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/criminal-profiler/main.py	2025-11-11 02:06	1720
+factory/apps/criminal-profiler/requirements.txt	2025-11-11 02:06	60
+factory/apps/data-export-service/Dockerfile	2025-11-11 02:06	551
+factory/apps/data-export-service/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/data-export-service/main.py	2025-11-11 02:06	1720
+factory/apps/data-export-service/requirements.txt	2025-11-11 02:06	60
+factory/apps/deception-detector/Dockerfile	2025-11-11 02:06	551
+factory/apps/deception-detector/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/deception-detector/main.py	2025-11-11 02:06	1720
+factory/apps/deception-detector/requirements.txt	2025-11-11 02:06	60
+factory/apps/deepfake-detector/Dockerfile	2025-11-11 02:06	551
+factory/apps/deepfake-detector/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/deepfake-detector/main.py	2025-11-11 02:06	1720
+factory/apps/deepfake-detector/requirements.txt	2025-11-11 02:06	60
+factory/apps/digital-archiver/Dockerfile	2025-11-11 02:06	481
+factory/apps/digital-archiver/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/digital-archiver/main.py	2025-11-11 02:06	1720
+factory/apps/digital-archiver/requirements.txt	2025-11-11 02:06	60
+factory/apps/embed-search/Dockerfile	2025-11-11 02:06	180
+factory/apps/embed-search/app.py	2025-11-11 02:06	92
+factory/apps/embed-search/requirements.txt	2025-11-11 02:06	43
+factory/apps/error-aggregator/Dockerfile	2025-11-11 02:06	551
+factory/apps/error-aggregator/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/error-aggregator/main.py	2025-11-11 02:06	1720
+factory/apps/error-aggregator/requirements.txt	2025-11-11 02:06	60
+factory/apps/evidence-tracker/Dockerfile	2025-11-11 02:06	180
+factory/apps/evidence-tracker/app.py	2025-11-11 02:06	92
+factory/apps/evidence-tracker/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/evidence-tracker/main.py	2025-11-11 02:06	1720
+factory/apps/evidence-tracker/requirements.txt	2025-11-11 02:06	43
+factory/apps/evidence-uploader/Dockerfile	2025-11-11 02:06	254
+factory/apps/evidence-uploader/app.py	2025-11-11 02:06	1784
+factory/apps/evidence-uploader/requirements.txt	2025-11-11 02:06	73
+factory/apps/external-integration/Dockerfile	2025-11-11 02:06	481
+factory/apps/external-integration/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/external-integration/main.py	2025-11-11 02:06	1720
+factory/apps/external-integration/requirements.txt	2025-11-11 02:06	60
+factory/apps/face-engine/Dockerfile	2025-11-11 02:06	180
+factory/apps/face-engine/app.py	2025-11-11 02:06	92
+factory/apps/face-engine/requirements.txt	2025-11-11 02:06	43
+factory/apps/feedback-api/Dockerfile	2025-11-11 02:06	551
+factory/apps/feedback-api/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/feedback-api/main.py	2025-11-11 02:06	1720
+factory/apps/feedback-api/requirements.txt	2025-11-11 02:06	60
+factory/apps/frontend-dashboard/Dockerfile	2025-11-11 02:06	551
+factory/apps/frontend-dashboard/app.py	2025-11-11 02:06	1645
+factory/apps/frontend-dashboard/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/frontend-dashboard/main.py	2025-11-11 02:06	1720
+factory/apps/frontend-dashboard/nginx.conf	2025-11-11 02:06	1546
+factory/apps/frontend-dashboard/requirements.txt	2025-11-11 02:06	60
+factory/apps/geospatial-tracker/Dockerfile	2025-11-11 02:06	551
+factory/apps/geospatial-tracker/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/geospatial-tracker/main.py	2025-11-11 02:06	1720
+factory/apps/geospatial-tracker/requirements.txt	2025-11-11 02:06	60
+factory/apps/graph-writer/Dockerfile	2025-11-11 02:06	370
+factory/apps/graph-writer/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/graph-writer/main.py	2025-11-11 02:06	1720
+factory/apps/graph-writer/requirements.txt	2025-11-11 02:06	60
+factory/apps/hashset-service/Dockerfile	2025-11-11 02:06	418
+factory/apps/hashset-service/app.py	2025-11-11 02:06	1894
+factory/apps/hashset-service/requirements.txt	2025-11-11 02:06	72
+factory/apps/ingest-gateway/Dockerfile	2025-11-11 02:06	382
+factory/apps/ingest-gateway/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/ingest-gateway/main.py	2025-11-11 02:06	1720
+factory/apps/ingest-gateway/requirements.txt	2025-11-11 02:06	60
+factory/apps/ingest-service/Dockerfile	2025-11-11 02:06	551
+factory/apps/ingest-service/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/ingest-service/main.py	2025-11-11 02:06	1720
+factory/apps/ingest-service/requirements.txt	2025-11-11 02:06	60
+factory/apps/ingest-worker/Dockerfile	2025-11-11 02:06	535
+factory/apps/ingest-worker/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/ingest-worker/main.py	2025-11-11 02:06	1720
+factory/apps/ingest-worker/requirements.txt	2025-11-11 02:06	60
+factory/apps/ingest-worker/worker.py	2025-11-11 02:06	6177
+factory/apps/integrity-monitor/Dockerfile	2025-11-11 02:06	551
+factory/apps/integrity-monitor/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/integrity-monitor/main.py	2025-11-11 02:06	1720
+factory/apps/integrity-monitor/requirements.txt	2025-11-11 02:06	60
+factory/apps/intrusion-detector/Dockerfile	2025-11-11 02:06	552
+factory/apps/intrusion-detector/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/intrusion-detector/main.py	2025-11-11 02:06	1720
+factory/apps/intrusion-detector/requirements.txt	2025-11-11 02:06	60
+factory/apps/investigation-api/Dockerfile	2025-11-11 02:06	551
+factory/apps/investigation-api/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/investigation-api/main.py	2025-11-11 02:06	1720
+factory/apps/investigation-api/requirements.txt	2025-11-11 02:06	60
+factory/apps/iot-forensics/Dockerfile	2025-11-11 02:06	551
+factory/apps/iot-forensics/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/iot-forensics/main.py	2025-11-11 02:06	1720
+factory/apps/iot-forensics/requirements.txt	2025-11-11 02:06	60
+factory/apps/language-processor/Dockerfile	2025-11-11 02:06	370
+factory/apps/language-processor/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/language-processor/main.py	2025-11-11 02:06	1720
+factory/apps/language-processor/requirements.txt	2025-11-11 02:06	60
+factory/apps/linguistic-analysis/Dockerfile	2025-11-11 02:06	551
+factory/apps/linguistic-analysis/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/linguistic-analysis/main.py	2025-11-11 02:06	1720
+factory/apps/linguistic-analysis/requirements.txt	2025-11-11 02:06	60
+factory/apps/media-analyzer/Dockerfile	2025-11-11 02:06	459
+factory/apps/media-analyzer/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/media-analyzer/main.py	2025-11-11 02:06	1720
+factory/apps/media-analyzer/requirements.txt	2025-11-11 02:06	60
+factory/apps/media-forensics-pro/Dockerfile	2025-11-11 02:06	551
+factory/apps/media-forensics-pro/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/media-forensics-pro/main.py	2025-11-11 02:06	1720
+factory/apps/media-forensics-pro/requirements.txt	2025-11-11 02:06	60
+factory/apps/media-forensics-pro/service.py	2025-11-11 02:06	338
+factory/apps/media-forensics/Dockerfile	2025-11-11 02:06	382
+factory/apps/media-forensics/app.py	2025-11-11 02:06	1842
+factory/apps/media-forensics/requirements.txt	2025-11-11 02:06	159
+factory/apps/medical-forensics/Dockerfile	2025-11-11 02:06	551
+factory/apps/medical-forensics/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/medical-forensics/main.py	2025-11-11 02:06	1720
+factory/apps/medical-forensics/requirements.txt	2025-11-11 02:06	60
+factory/apps/memory-forensics/Dockerfile	2025-11-11 02:06	551
+factory/apps/memory-forensics/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/memory-forensics/main.py	2025-11-11 02:06	1720
+factory/apps/memory-forensics/requirements.txt	2025-11-11 02:06	60
+factory/apps/mobile-forensics/Dockerfile	2025-11-11 02:06	551
+factory/apps/mobile-forensics/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/mobile-forensics/main.py	2025-11-11 02:06	1720
+factory/apps/mobile-forensics/requirements.txt	2025-11-11 02:06	60
+factory/apps/mobility-analytics/Dockerfile	2025-11-11 02:06	206
+factory/apps/mobility-analytics/app.py	2025-11-11 02:06	1874
+factory/apps/mobility-analytics/requirements.txt	2025-11-11 02:06	86
+factory/apps/network-mapper/Dockerfile	2025-11-11 02:06	551
+factory/apps/network-mapper/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/network-mapper/main.py	2025-11-11 02:06	1720
+factory/apps/network-mapper/requirements.txt	2025-11-11 02:06	60
+factory/apps/neural-core/Dockerfile	2025-11-11 02:06	266
+factory/apps/neural-core/app.py	2025-11-11 02:06	1463
+factory/apps/neural-core/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/neural-core/main.py	2025-11-11 02:06	3909
+factory/apps/neural-core/neural_brain.py	2025-11-11 02:06	341
+factory/apps/neural-core/requirements.txt	2025-11-11 02:06	200
+factory/apps/nlp/Dockerfile	2025-11-11 02:06	214
+factory/apps/nlp/main.py	2025-11-11 02:06	575
+factory/apps/nlp/requirements.txt	2025-11-11 02:06	93
+factory/apps/ocr-engine/Dockerfile	2025-11-11 02:06	180
+factory/apps/ocr-engine/app.py	2025-11-11 02:06	92
+factory/apps/ocr-engine/requirements.txt	2025-11-11 02:06	43
+factory/apps/orchestrator/Dockerfile	2025-11-11 02:06	551
+factory/apps/orchestrator/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/orchestrator/main.py	2025-11-11 02:06	1720
+factory/apps/orchestrator/requirements.txt	2025-11-11 02:06	60
+factory/apps/predictive-analytics/Dockerfile	2025-11-11 02:06	551
+factory/apps/predictive-analytics/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/predictive-analytics/main.py	2025-11-11 02:06	1720
+factory/apps/predictive-analytics/requirements.txt	2025-11-11 02:06	60
+factory/apps/quantum-security/Dockerfile	2025-11-11 02:06	551
+factory/apps/quantum-security/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/quantum-security/main.py	2025-11-11 02:06	1720
+factory/apps/quantum-security/qs.py	2025-11-11 02:06	357
+factory/apps/quantum-security/requirements.txt	2025-11-11 02:06	60
+factory/apps/real-time-dashboard/Dockerfile	2025-11-11 02:06	481
+factory/apps/real-time-dashboard/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/real-time-dashboard/main.py	2025-11-11 02:06	1720
+factory/apps/real-time-dashboard/requirements.txt	2025-11-11 02:06	60
+factory/apps/relationship-intel/Dockerfile	2025-11-11 02:06	323
+factory/apps/relationship-intel/app.py	2025-11-11 02:06	8636
+factory/apps/relationship-intel/requirements.txt	2025-11-11 02:06	99
+factory/apps/relationship-risk/Dockerfile	2025-11-11 02:06	206
+factory/apps/relationship-risk/app.py	2025-11-11 02:06	1735
+factory/apps/relationship-risk/requirements.txt	2025-11-11 02:06	86
+factory/apps/report-generator/Dockerfile	2025-11-11 02:06	551
+factory/apps/report-generator/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/report-generator/main.py	2025-11-11 02:06	1720
+factory/apps/report-generator/requirements.txt	2025-11-11 02:06	60
+factory/apps/risk-analyzer/Dockerfile	2025-11-11 02:06	370
+factory/apps/risk-analyzer/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/risk-analyzer/main.py	2025-11-11 02:06	1720
+factory/apps/risk-analyzer/requirements.txt	2025-11-11 02:06	60
+factory/apps/social-analyzer/Dockerfile	2025-11-11 02:06	551
+factory/apps/social-analyzer/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/social-analyzer/main.py	2025-11-11 02:06	1720
+factory/apps/social-analyzer/requirements.txt	2025-11-11 02:06	60
+factory/apps/social-archive/Dockerfile	2025-11-11 02:06	206
+factory/apps/social-archive/app.py	2025-11-11 02:06	5730
+factory/apps/social-archive/requirements.txt	2025-11-11 02:06	101
+factory/apps/social-correlator/Dockerfile	2025-11-11 02:06	206
+factory/apps/social-correlator/app.py	2025-11-11 02:06	10046
+factory/apps/social-correlator/requirements.txt	2025-11-11 02:06	132
+factory/apps/social-intelligence/Dockerfile	2025-11-11 02:06	551
+factory/apps/social-intelligence/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/social-intelligence/main.py	2025-11-11 02:06	1720
+factory/apps/social-intelligence/requirements.txt	2025-11-11 02:06	60
+factory/apps/social-intelligence/social.py	2025-11-11 02:06	493
+factory/apps/social-linker/Dockerfile	2025-11-11 02:06	206
+factory/apps/social-linker/app.py	2025-11-11 02:06	1183
+factory/apps/social-linker/requirements.txt	2025-11-11 02:06	51
+factory/apps/status-unifier/Dockerfile	2025-11-11 02:06	411
+factory/apps/status-unifier/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/status-unifier/main.py	2025-11-11 02:06	1720
+factory/apps/status-unifier/requirements.txt	2025-11-11 02:06	60
+factory/apps/telegram-bots/Dockerfile	2025-11-11 02:06	551
+factory/apps/telegram-bots/bot.py	2025-11-11 02:06	64
+factory/apps/telegram-bots/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/telegram-bots/enhanced_bot.py	2025-11-11 02:06	1654
+factory/apps/telegram-bots/entry.py	2025-11-11 02:06	1756
+factory/apps/telegram-bots/main.py	2025-11-11 02:06	1720
+factory/apps/telegram-bots/requirements.txt	2025-11-11 02:06	60
+factory/apps/telegram-bots/simple_bot.py	2025-11-11 02:06	2167
+factory/apps/temporal-forensics/Dockerfile	2025-11-11 02:06	551
+factory/apps/temporal-forensics/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/temporal-forensics/main.py	2025-11-11 02:06	1720
+factory/apps/temporal-forensics/requirements.txt	2025-11-11 02:06	60
+factory/apps/threat-intelligence/Dockerfile	2025-11-11 02:06	551
+factory/apps/threat-intelligence/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/threat-intelligence/main.py	2025-11-11 02:06	1720
+factory/apps/threat-intelligence/requirements.txt	2025-11-11 02:06	60
+factory/apps/triage/Dockerfile	2025-11-11 02:06	370
+factory/apps/triage/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/triage/main.py	2025-11-11 02:06	1720
+factory/apps/triage/requirements.txt	2025-11-11 02:06	60
+factory/apps/video-metadata/Dockerfile	2025-11-11 02:06	344
+factory/apps/video-metadata/app.py	2025-11-11 02:06	678
+factory/apps/video-metadata/requirements.txt	2025-11-11 02:06	54
+factory/apps/video-prober/Dockerfile	2025-11-11 02:06	344
+factory/apps/video-prober/app.py	2025-11-11 02:06	613
+factory/apps/video-prober/requirements.txt	2025-11-11 02:06	43
+factory/apps/vision-engine/Dockerfile	2025-11-11 02:06	505
+factory/apps/vision-engine/app.py	2025-11-11 02:06	1277
+factory/apps/vision-engine/requirements.txt	2025-11-11 02:06	113
+factory/apps/zero-trust-enforcer/Dockerfile	2025-11-11 02:06	551
+factory/apps/zero-trust-enforcer/docker-entrypoint.sh	2025-11-11 02:06	1124
+factory/apps/zero-trust-enforcer/main.py	2025-11-11 02:06	1720
+factory/apps/zero-trust-enforcer/requirements.txt	2025-11-11 02:06	60
+factory/backups/apps/iot-forensics/Dockerfile	2025-11-11 02:07	551
+factory/backups/apps/iot-forensics/requirements.txt	2025-11-11 02:07	60
+factory/backups/apps/quantum-security/Dockerfile	2025-11-11 02:07	551
+factory/backups/apps/quantum-security/requirements.txt	2025-11-11 02:07	60
+factory/bin/00_prep.sh	2025-11-11 02:07	3239
+factory/bin/01_stubs.sh	2025-11-11 02:07	3827
+factory/bin/02_compose_write.sh	2025-11-11 02:07	11214
+factory/bin/03_preflight.sh	2025-11-11 02:07	639
+factory/bin/04_up.sh	2025-11-11 02:07	404
+factory/bin/05_health.sh	2025-11-11 02:07	562
+factory/data/warehouse/pg_hba.conf	2025-11-11 02:07	5743
+factory/data/warehouse/pg_ident.conf	2025-11-11 02:07	2640
+factory/data/warehouse/postgresql.auto.conf	2025-11-11 02:07	88
+factory/data/warehouse/postgresql.conf	2025-11-11 02:07	29770
+factory/ff_doctor.sh	2025-11-11 02:07	13333
+factory/ffactory_titan_full.sh	2025-11-11 02:07	34467
+factory/fix_yaml_complete.sh	2025-11-11 02:07	3571
+factory/gateway.py	2025-11-11 04:27	1280
+factory/scripts/audio_analysis.sh	2025-11-11 02:07	820
+factory/scripts/audit.sh	2025-11-11 02:07	1025
+factory/scripts/backup.sh	2025-11-11 02:07	403
+factory/scripts/bots_fix_and_wire.sh	2025-11-11 02:07	2128
+factory/scripts/complete_setup.sh	2025-11-11 02:07	20212
+factory/scripts/deploy-ultimate-system.sh	2025-11-11 02:07	655
+factory/scripts/docker-entrypoint.sh	2025-11-11 02:07	730
+factory/scripts/docker-entrypoint.wait.sh	2025-11-11 02:07	607
+factory/scripts/doctor_case_manager.sh	2025-11-11 02:07	939
+factory/scripts/ff_00_env.sh	2025-11-11 02:07	572
+factory/scripts/ff_100_all.sh	2025-11-11 02:07	499
+factory/scripts/ff_10_clean.sh	2025-11-11 02:07	474
+factory/scripts/ff_20_core_up.sh	2025-11-11 02:07	393
+factory/scripts/ff_30_apps_up.sh	2025-11-11 02:07	323
+factory/scripts/ff_40_ai_echo.sh	2025-11-11 02:07	602
+factory/scripts/ff_50_health_fix.sh	2025-11-11 02:07	1023
+factory/scripts/ff_70_services.sh	2025-11-11 02:07	1378
+factory/scripts/ff_90_verify.sh	2025-11-11 02:07	459
+factory/scripts/ff_ai_fix_final.sh	2025-11-11 02:07	1371
+factory/scripts/ff_ai_services_fix.sh	2025-11-11 02:07	942
+factory/scripts/ff_armor_up.sh	2025-11-11 02:07	1596
+factory/scripts/ff_asr_final_production.sh	2025-11-11 02:07	6920
+factory/scripts/ff_asr_power_final.sh	2025-11-11 02:07	7251
+factory/scripts/ff_auto_backup.sh	2025-11-11 02:07	383
+factory/scripts/ff_backup.sh	2025-11-11 02:07	1079
+factory/scripts/ff_backup_now.sh	2025-11-11 02:07	1948
+factory/scripts/ff_behavior_pack.sh	2025-11-11 02:07	9653
+factory/scripts/ff_board.sh	2025-11-11 02:07	1266
+factory/scripts/ff_check_all.sh	2025-11-11 02:07	331
+factory/scripts/ff_comment.sh	2025-11-11 02:07	1118
+factory/scripts/ff_complete_fix.sh	2025-11-11 02:07	9473
+factory/scripts/ff_compose_cycle.sh	2025-11-11 02:07	679
+factory/scripts/ff_core_fix_now.sh	2025-11-11 02:07	3141
+factory/scripts/ff_core_init_once.sh	2025-11-11 02:07	1299
+factory/scripts/ff_core_repair_now.sh	2025-11-11 02:07	4047
+factory/scripts/ff_core_report.sh	2025-11-11 02:07	1083
+factory/scripts/ff_core_restore.sh	2025-11-11 02:07	4332
+factory/scripts/ff_correlation_power.sh	2025-11-11 02:07	6755
+factory/scripts/ff_crash_diagnostic.sh	2025-11-11 02:07	3564
+factory/scripts/ff_crashwatch.sh	2025-11-11 02:07	1895
+factory/scripts/ff_create_ai_apps.sh	2025-11-11 02:07	1805
+factory/scripts/ff_create_real_ai.sh	2025-11-11 02:07	5476
+factory/scripts/ff_create_real_ai_fixed.sh	2025-11-11 02:07	6221
+factory/scripts/ff_db_hotfix.sh	2025-11-11 02:07	3884
+factory/scripts/ff_db_rescue.sh	2025-11-11 02:07	3427
+factory/scripts/ff_db_surgery.sh	2025-11-11 02:07	3547
+factory/scripts/ff_diagnostic_report.sh	2025-11-11 02:07	2527
+factory/scripts/ff_doctor.sh	2025-11-11 02:07	8425
+factory/scripts/ff_doctor_enhanced.sh	2025-11-11 02:07	1813
+factory/scripts/ff_emergency_fix.sh	2025-11-11 02:07	519
+factory/scripts/ff_env_bootstrap.sh	2025-11-11 02:07	1168
+factory/scripts/ff_ext_hotfix_and_boot.sh	2025-11-11 02:07	10059
+factory/scripts/ff_ext_pack.sh	2025-11-11 02:07	9189
+factory/scripts/ff_ext_repair.sh	2025-11-11 02:07	10903
+factory/scripts/ff_ext_upgrade.sh	2025-11-11 02:07	8676
+factory/scripts/ff_final_fix.sh	2025-11-11 02:07	5632
+factory/scripts/ff_final_merge.sh	2025-11-11 02:07	6532
+factory/scripts/ff_final_power.sh	2025-11-11 02:07	24931
+factory/scripts/ff_final_power_fixed.sh	2025-11-11 02:07	2762
+factory/scripts/ff_final_status.sh	2025-11-11 02:07	1734
+factory/scripts/ff_final_test.sh	2025-11-11 02:07	1607
+factory/scripts/ff_fix_all.sh	2025-11-11 02:07	15737
+factory/scripts/ff_fix_all_now.sh	2025-11-11 02:07	2480
+factory/scripts/ff_fix_and_boot.sh	2025-11-11 02:07	13824
+factory/scripts/ff_fix_and_run.sh	2025-11-11 02:07	5967
+factory/scripts/ff_fix_build_deps.sh	2025-11-11 02:07	1081
+factory/scripts/ff_fix_local_images.sh	2025-11-11 02:07	889
+factory/scripts/ff_fix_now.sh	2025-11-11 02:07	3692
+factory/scripts/ff_force_up.sh	2025-11-11 02:07	1848
+factory/scripts/ff_full_diag.sh	2025-11-11 02:07	6368
+factory/scripts/ff_full_power.sh	2025-11-11 02:07	2201
+factory/scripts/ff_health_lib.sh	2025-11-11 02:07	3898
+factory/scripts/ff_healthd.py	2025-11-11 02:07	2470
+factory/scripts/ff_hotfix_doctor.sh	2025-11-11 02:07	815
+factory/scripts/ff_hotfix_smart_runner.sh	2025-11-11 02:07	10694
+factory/scripts/ff_install_board.sh	2025-11-11 02:07	10947
+factory/scripts/ff_install_smart_doctor.sh	2025-11-11 02:07	12499
+factory/scripts/ff_king_control.sh	2025-11-11 02:07	5248
+factory/scripts/ff_lib.sh	2025-11-11 02:07	1212
+factory/scripts/ff_lib_multi.sh	2025-11-11 02:07	797
+factory/scripts/ff_live_monitor.sh	2025-11-11 02:07	337
+factory/scripts/ff_max_power.sh	2025-11-11 02:07	5608
+factory/scripts/ff_minio_worm.sh	2025-11-11 02:07	496
+factory/scripts/ff_neo4j_fix.sh	2025-11-11 02:07	1333
+factory/scripts/ff_nlp_power.sh	2025-11-11 02:07	5571
+factory/scripts/ff_nsrl_load.sh	2025-11-11 02:07	852
+factory/scripts/ff_omni.sh	2025-11-11 02:07	8659
+factory/scripts/ff_onekey_boot.sh	2025-11-11 02:07	15180
+factory/scripts/ff_patch_helpers.sh	2025-11-11 02:07	1856
+factory/scripts/ff_pg_fix.sh	2025-11-11 02:07	4737
+factory/scripts/ff_pg_rescue.sh	2025-11-11 02:07	878
+factory/scripts/ff_pg_single_fix.sh	2025-11-11 02:07	3325
+factory/scripts/ff_port_check.sh	2025-11-11 02:07	2127
+factory/scripts/ff_port_fix.sh	2025-11-11 02:07	3655
+factory/scripts/ff_postgres_setup.sh	2025-11-11 02:07	3694
+factory/scripts/ff_power_check.sh	2025-11-11 02:07	2702
+factory/scripts/ff_power_fix_all.sh	2025-11-11 02:07	15035
+factory/scripts/ff_power_pack.sh	2025-11-11 02:07	10334
+factory/scripts/ff_power_pack_II.sh	2025-11-11 02:07	16087
+factory/scripts/ff_power_pack_max.sh	2025-11-11 02:07	12987
+factory/scripts/ff_power_pack_maxfix.sh	2025-11-11 02:07	13382
+factory/scripts/ff_power_pack_v2.sh	2025-11-11 02:07	9891
+factory/scripts/ff_production_check.sh	2025-11-11 02:07	1256
+factory/scripts/ff_recover_all.sh	2025-11-11 02:07	4763
+factory/scripts/ff_recover_core_apps.sh	2025-11-11 02:07	14594
+factory/scripts/ff_recover_db_minimal.sh	2025-11-11 02:07	2640
+factory/scripts/ff_relation_pack.sh	2025-11-11 02:07	10955
+factory/scripts/ff_repair_pack.sh	2025-11-11 02:07	9603
+factory/scripts/ff_safe_apply.sh	2025-11-11 02:07	2560
+factory/scripts/ff_safe_rebuild.sh	2025-11-11 02:07	5131
+factory/scripts/ff_salvage.sh	2025-11-11 02:07	5903
+factory/scripts/ff_selective_restore.sh	2025-11-11 02:07	4064
+factory/scripts/ff_selfaware_patch.sh	2025-11-11 02:07	6297
+factory/scripts/ff_set_test_pw.sh	2025-11-11 02:07	3809
+factory/scripts/ff_smart.sh	2025-11-11 02:07	4703
+factory/scripts/ff_smart_doctor.sh	2025-11-11 02:07	6388
+factory/scripts/ff_smart_fix.sh	2025-11-11 02:07	8889
+factory/scripts/ff_smart_maintain.sh	2025-11-11 02:07	1553
+factory/scripts/ff_social_link_power.sh	2025-11-11 02:07	12205
+factory/scripts/ff_social_pack.sh	2025-11-11 02:07	11518
+factory/scripts/ff_start.sh	2025-11-11 02:07	1255
+factory/scripts/ff_super.sh	2025-11-11 02:07	6696
+factory/scripts/ff_test_restart_grafana.sh	2025-11-11 02:07	741
+factory/scripts/ff_total_restore.sh	2025-11-11 02:07	5798
+factory/scripts/ff_ultimate_fixer.sh	2025-11-11 02:07	5980
+factory/scripts/ff_ultimate_launch.sh	2025-11-11 02:07	1939
+factory/scripts/ff_ultimate_power.sh	2025-11-11 02:07	9999
+factory/scripts/ff_ultra_pack.sh	2025-11-11 02:07	8241
+factory/scripts/ff_verify_all.sh	2025-11-11 02:07	1906
+factory/scripts/ffactory_all_in_one.sh	2025-11-11 02:07	20573
+factory/scripts/ffactory_doctor.sh	2025-11-11 02:07	22721
+factory/scripts/ffactory_fix_and_run.sh	2025-11-11 02:07	10467
+factory/scripts/ffactory_health.sh	2025-11-11 02:07	83
+factory/scripts/ffactory_neo4j_doctor.sh	2025-11-11 02:07	5512
+factory/scripts/ffactory_neo4j_fix.sh	2025-11-11 02:07	1477
+factory/scripts/ffactory_ops_fix.sh	2025-11-11 02:07	11065
+factory/scripts/fix_bots_and_health.sh	2025-11-11 02:07	4984
+factory/scripts/fix_now.sh	2025-11-11 02:07	3030
+factory/scripts/health_check.sh	2025-11-11 02:07	476
+factory/scripts/healthcheck.sh	2025-11-11 02:07	441
+factory/scripts/neo4j_doctor_smart.sh	2025-11-11 02:07	5212
+factory/scripts/neo4j_port_fix_run.sh	2025-11-11 02:07	3005
+factory/scripts/neo4j_quick_fix.sh	2025-11-11 02:07	1478
+factory/scripts/neo4j_smart_repair.sh	2025-11-11 02:07	2378
+factory/scripts/neo4j_stable_fix.sh	2025-11-11 02:07	2758
+factory/scripts/pack_apps_sh.sh	2025-11-11 02:07	842
+factory/scripts/pack_apps_sh_now.sh	2025-11-11 02:07	33
+factory/scripts/self_aware_monitor.sh	2025-11-11 02:07	1182
+factory/scripts/setup_real_forensics.sh	2025-11-11 02:07	25313
+factory/scripts/shutdown.sh	2025-11-11 02:07	192
+factory/scripts/system_audit.sh	2025-11-11 02:07	9293
+factory/scripts/system_identity.sh	2025-11-11 02:07	1979
+factory/scripts/system_memory.sh	2025-11-11 02:07	2818
+factory/scripts/test_grafana_fix.sh	2025-11-11 02:07	2059
+factory/scripts/test_grafana_memory.sh	2025-11-11 02:07	1560
+factory/scripts/test_investigator.sh	2025-11-11 02:07	1141
+factory/scripts/test_restart_memory.sh	2025-11-11 02:07	1534
+factory/scripts/test_restart_memory_v2.sh	2025-11-11 02:07	1998
+factory/scripts/test_restart_memory_v3.sh	2025-11-11 02:07	2267
+factory/scripts/wait-core.sh	2025-11-11 02:07	402
+factory/scripts/wait-entrypoint-deps.sh	2025-11-11 02:07	463
+factory/scripts/wait-entrypoint.sh	2025-11-11 02:07	338
+factory/scripts/wait-for-core.sh	2025-11-11 02:07	545
+factory/scripts/wait-for-neo4j.sh	2025-11-11 02:07	123
+factory/scripts/wait-for-postgres.sh	2025-11-11 02:07	170
+factory/stack/.overrides/docker-compose.entrypoint.yml	2025-11-11 02:07	10376
+factory/stack/.overrides/docker-compose.health.yml	2025-11-11 02:07	718
+factory/stack/advanced-forensics/Dockerfile	2025-11-11 02:07	692
+factory/stack/advanced-forensics/install_volatility3.sh	2025-11-11 02:07	369
+factory/stack/advanced-forensics/memory_analyzer/advanced_memory_forensics.py	2025-11-11 02:07	11959
+factory/stack/advanced-forensics/requirements.txt	2025-11-11 02:07	111
+factory/stack/advanced-forensics/usb_analyzer/usb_forensics.py	2025-11-11 02:07	6721
+factory/stack/correlation-engine/Dockerfile	2025-11-11 02:07	382
+factory/stack/correlation-engine/app/main.py	2025-11-11 02:07	1288
+factory/stack/correlation-engine/requirements.txt	2025-11-11 02:07	59
+factory/stack/docker-compose.ai.yml	2025-11-11 02:07	1427
+factory/stack/docker-compose.apps-ext.yml	2025-11-11 02:07	1256
+factory/stack/docker-compose.apps.auto.disabled.yml	2025-11-11 02:07	2048
+factory/stack/docker-compose.apps.auto.yml	2025-11-11 02:07	1111
+factory/stack/docker-compose.apps.ext.clean.yml	2025-11-11 02:07	1239
+factory/stack/docker-compose.apps.ext.yml	2025-11-11 02:07	1331
+factory/stack/docker-compose.apps.ext2.yml	2025-11-11 02:07	1222
+factory/stack/docker-compose.apps.ext3.yml	2025-11-11 02:07	2022
+factory/stack/docker-compose.apps.ext4.yml	2025-11-11 02:07	1116
+factory/stack/docker-compose.apps.fixed.yml	2025-11-11 02:07	2968
+factory/stack/docker-compose.apps.links.yml	2025-11-11 02:07	757
+factory/stack/docker-compose.apps.pack2.yml	2025-11-11 02:07	1518
+factory/stack/docker-compose.apps.social.yml	2025-11-11 02:07	1272
+factory/stack/docker-compose.apps.yml	2025-11-11 02:07	1582
+factory/stack/docker-compose.behavior.yml	2025-11-11 02:07	418
+factory/stack/docker-compose.core.clean.yml	2025-11-11 02:07	1176
+factory/stack/docker-compose.core.fixed.yml	2025-11-11 02:07	2086
+factory/stack/docker-compose.core.yml	2025-11-11 02:07	2351
+factory/stack/docker-compose.db-core.yml	2025-11-11 02:07	574
+factory/stack/docker-compose.db-env.yml	2025-11-11 02:07	306
+factory/stack/docker-compose.db-fix.yml	2025-11-11 02:07	608
+factory/stack/docker-compose.depends.yml	2025-11-11 02:07	423
+factory/stack/docker-compose.gpu.yml	2025-11-11 02:07	368
+factory/stack/docker-compose.health.yml	2025-11-11 02:07	577
+factory/stack/docker-compose.monitoring.yml	2025-11-11 02:07	1134
+factory/stack/docker-compose.neo4j-env.yml	2025-11-11 02:07	253
+factory/stack/docker-compose.obsv.yml	2025-11-11 02:07	1751
+factory/stack/docker-compose.override.yml	2025-11-11 02:07	624
+factory/stack/docker-compose.relation.yml	2025-11-11 02:07	414
+factory/stack/docker-compose.relationship.yml	2025-11-11 02:07	0
+factory/stack/docker-compose.social.yml	2025-11-11 02:07	766
+factory/stack/docker-compose.ultimate.yml	2025-11-11 02:07	13142
+factory/stack/docker-compose.yml	2025-11-11 02:07	2153
+factory/stack/fix_compose.py	2025-11-11 02:07	550
+factory/stack/monitoring/prometheus.yml	2025-11-11 02:07	133
+factory/stack/nginx.gateway.conf	2025-11-11 02:07	907
+factory/stack/overrides/health.autofix.yml	2025-11-11 02:07	1033
+factory/stack/prometheus.yml	2025-11-11 02:07	289
+factory/stack/run_titan_safe.sh	2025-11-11 02:07	34879
+factory/stack/safe_up.sh	2025-11-11 02:07	1389
+ffactory/apps/advanced-forensics/Dockerfile	2025-11-01 13:30	738
+ffactory/apps/advanced-forensics/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/advanced-steganalysis/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/advanced-steganalysis/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/ai-reporting/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/ai-reporting/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/alert-manager/Dockerfile	2025-11-01 13:30	481
+ffactory/apps/alert-manager/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/anomaly-detector/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/anomaly-detector/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/anti-anti-forensics/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/anti-anti-forensics/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/api-gateway/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/api-gateway/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/asr-engine/Dockerfile	2025-11-01 15:53	537
+ffactory/apps/asr-engine/requirements.txt	2025-11-01 15:53	149
+ffactory/apps/audit-logger/Dockerfile	2025-11-01 13:30	180
+ffactory/apps/audit-logger/requirements.txt	2025-11-01 09:41	43
+ffactory/apps/backup-manager/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/backup-manager/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/behavior-analytics/Dockerfile	2025-11-01 13:30	180
+ffactory/apps/behavior-analytics/requirements.txt	2025-11-01 09:43	57
+ffactory/apps/behavioral-analytics/Dockerfile	2025-11-01 13:30	206
+ffactory/apps/behavioral-analytics/requirements.txt	2025-11-01 09:25	86
+ffactory/apps/behavioral-patterns/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/behavioral-patterns/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/blockchain-analyzer/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/blockchain-analyzer/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/bot-admin/Dockerfile	2025-11-01 13:30	435
+ffactory/apps/bot-admin/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/bot-nextwin/Dockerfile	2025-11-01 13:30	452
+ffactory/apps/bot-nextwin/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/case-manager/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/case-manager/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/chain-custody-verifier/Dockerfile	2025-11-01 13:30	481
+ffactory/apps/chain-custody-verifier/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/chain-of-custody-manager/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/chain-of-custody-manager/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/cloud-forensics/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/cloud-forensics/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/collaborative-analysis/Dockerfile	2025-11-01 13:30	481
+ffactory/apps/collaborative-analysis/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/compliance-checker/Dockerfile	2025-11-01 13:30	481
+ffactory/apps/compliance-checker/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/correlation-engine/Dockerfile	2025-11-01 13:30	206
+ffactory/apps/correlation-engine/requirements.txt	2025-11-01 07:45	77
+ffactory/apps/correlation/Dockerfile	2025-11-01 13:30	214
+ffactory/apps/correlation/requirements.txt	2025-11-01 13:28	76
+ffactory/apps/criminal-profiler/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/criminal-profiler/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/data-export-service/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/data-export-service/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/deception-detector/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/deception-detector/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/deepfake-detector/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/deepfake-detector/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/digital-archiver/Dockerfile	2025-11-01 13:30	481
+ffactory/apps/digital-archiver/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/embed-search/Dockerfile	2025-11-01 13:30	180
+ffactory/apps/embed-search/requirements.txt	2025-11-01 09:41	43
+ffactory/apps/error-aggregator/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/error-aggregator/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/evidence-tracker/Dockerfile	2025-11-01 13:30	180
+ffactory/apps/evidence-tracker/requirements.txt	2025-11-01 09:41	43
+ffactory/apps/evidence-uploader/Dockerfile	2025-11-01 13:30	254
+ffactory/apps/evidence-uploader/requirements.txt	2025-11-01 09:01	73
+ffactory/apps/external-integration/Dockerfile	2025-11-01 13:30	481
+ffactory/apps/external-integration/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/face-engine/Dockerfile	2025-11-01 13:30	180
+ffactory/apps/face-engine/requirements.txt	2025-11-01 09:41	43
+ffactory/apps/feedback-api/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/feedback-api/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/frontend-dashboard/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/frontend-dashboard/nginx.conf	2025-11-01 02:07	1546
+ffactory/apps/frontend-dashboard/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/geospatial-tracker/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/geospatial-tracker/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/graph-writer/Dockerfile	2025-11-01 13:30	370
+ffactory/apps/graph-writer/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/hashset-service/Dockerfile	2025-11-01 16:02	418
+ffactory/apps/hashset-service/requirements.txt	2025-11-01 16:02	72
+ffactory/apps/ingest-gateway/Dockerfile	2025-11-01 13:30	382
+ffactory/apps/ingest-gateway/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/ingest-service/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/ingest-service/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/ingest-worker/Dockerfile	2025-11-01 13:30	535
+ffactory/apps/ingest-worker/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/integrity-monitor/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/integrity-monitor/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/intrusion-detector/Dockerfile	2025-11-01 13:30	552
+ffactory/apps/intrusion-detector/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/investigation-api/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/investigation-api/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/iot-forensics/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/iot-forensics/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/language-processor/Dockerfile	2025-11-01 13:30	370
+ffactory/apps/language-processor/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/linguistic-analysis/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/linguistic-analysis/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/media-analyzer/Dockerfile	2025-11-01 13:30	459
+ffactory/apps/media-analyzer/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/media-forensics-pro/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/media-forensics-pro/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/media-forensics/Dockerfile	2025-11-01 16:02	382
+ffactory/apps/media-forensics/requirements.txt	2025-11-01 16:02	159
+ffactory/apps/medical-forensics/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/medical-forensics/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/memory-forensics/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/memory-forensics/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/mobile-forensics/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/mobile-forensics/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/mobility-analytics/Dockerfile	2025-11-01 13:30	206
+ffactory/apps/mobility-analytics/requirements.txt	2025-11-01 09:25	86
+ffactory/apps/network-mapper/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/network-mapper/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/neural-core/Dockerfile	2025-11-01 15:53	266
+ffactory/apps/neural-core/requirements.txt	2025-11-08 06:49	200
+ffactory/apps/nlp/Dockerfile	2025-11-01 13:30	214
+ffactory/apps/nlp/requirements.txt	2025-11-01 13:28	93
+ffactory/apps/ocr-engine/Dockerfile	2025-11-01 13:30	180
+ffactory/apps/ocr-engine/requirements.txt	2025-11-01 09:41	43
+ffactory/apps/orchestrator/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/orchestrator/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/predictive-analytics/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/predictive-analytics/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/quantum-security/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/quantum-security/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/real-time-dashboard/Dockerfile	2025-11-01 13:30	481
+ffactory/apps/real-time-dashboard/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/relationship-intel/Dockerfile	2025-11-01 15:52	323
+ffactory/apps/relationship-intel/requirements.txt	2025-11-01 15:52	99
+ffactory/apps/relationship-risk/Dockerfile	2025-11-01 13:30	206
+ffactory/apps/relationship-risk/requirements.txt	2025-11-01 09:25	86
+ffactory/apps/report-generator/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/report-generator/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/risk-analyzer/Dockerfile	2025-11-01 13:30	370
+ffactory/apps/risk-analyzer/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/social-analyzer/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/social-analyzer/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/social-archive/Dockerfile	2025-11-01 15:51	206
+ffactory/apps/social-archive/requirements.txt	2025-11-01 15:51	101
+ffactory/apps/social-correlator/Dockerfile	2025-11-01 15:51	206
+ffactory/apps/social-correlator/requirements.txt	2025-11-01 15:51	132
+ffactory/apps/social-intelligence/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/social-intelligence/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/social-linker/Dockerfile	2025-11-01 15:51	206
+ffactory/apps/social-linker/requirements.txt	2025-11-01 15:51	51
+ffactory/apps/status-unifier/Dockerfile	2025-11-01 13:30	411
+ffactory/apps/status-unifier/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/telegram-bots/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/telegram-bots/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/temporal-forensics/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/temporal-forensics/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/threat-intelligence/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/threat-intelligence/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/triage/Dockerfile	2025-11-01 13:30	370
+ffactory/apps/triage/requirements.txt	2025-11-01 07:18	60
+ffactory/apps/video-metadata/Dockerfile	2025-11-01 15:51	344
+ffactory/apps/video-metadata/requirements.txt	2025-11-01 15:51	54
+ffactory/apps/video-prober/Dockerfile	2025-11-01 13:30	344
+ffactory/apps/video-prober/requirements.txt	2025-11-01 09:01	43
+ffactory/apps/vision-engine/Dockerfile	2025-11-01 16:02	505
+ffactory/apps/vision-engine/requirements.txt	2025-11-01 16:02	113
+ffactory/apps/zero-trust-enforcer/Dockerfile	2025-11-01 13:30	551
+ffactory/apps/zero-trust-enforcer/requirements.txt	2025-11-01 07:18	60
+ffactory/backups/apps/iot-forensics/Dockerfile	2025-11-01 13:30	551
+ffactory/backups/apps/iot-forensics/requirements.txt	2025-11-01 10:54	60
+ffactory/backups/apps/quantum-security/Dockerfile	2025-11-01 13:30	551
+ffactory/backups/apps/quantum-security/requirements.txt	2025-11-01 10:54	60
+ffactory/data/warehouse/pg_hba.conf	2025-10-30 06:14	5743
+ffactory/data/warehouse/pg_ident.conf	2025-10-30 06:14	2640
+ffactory/data/warehouse/postgresql.auto.conf	2025-10-30 06:14	88
+ffactory/data/warehouse/postgresql.conf	2025-10-30 06:14	29770
+ffactory/stack/.overrides/docker-compose.entrypoint.yml	2025-11-01 05:25	10376
+ffactory/stack/.overrides/docker-compose.health.yml	2025-11-01 05:25	718
+ffactory/stack/advanced-forensics/Dockerfile	2025-11-01 13:30	692
+ffactory/stack/advanced-forensics/requirements.txt	2025-10-30 10:02	111
+ffactory/stack/correlation-engine/Dockerfile	2025-11-01 13:30	382
+ffactory/stack/correlation-engine/requirements.txt	2025-10-30 10:17	59
+ffactory/stack/docker-compose.ai.yml	2025-11-01 15:53	1427
+ffactory/stack/docker-compose.apps-ext.yml	2025-11-01 13:30	1256
+ffactory/stack/docker-compose.apps.auto.disabled.yml	2025-11-01 13:30	2048
+ffactory/stack/docker-compose.apps.auto.yml	2025-11-01 13:30	1111
+ffactory/stack/docker-compose.apps.ext.clean.yml	2025-11-01 16:01	1239
+ffactory/stack/docker-compose.apps.ext.yml	2025-11-01 16:02	1331
+ffactory/stack/docker-compose.apps.ext2.yml	2025-11-01 13:30	1222
+ffactory/stack/docker-compose.apps.ext3.yml	2025-11-01 13:30	2022
+ffactory/stack/docker-compose.apps.ext4.yml	2025-11-01 13:30	1116
+ffactory/stack/docker-compose.apps.fixed.yml	2025-11-01 15:55	2968
+ffactory/stack/docker-compose.apps.links.yml	2025-11-01 15:51	757
+ffactory/stack/docker-compose.apps.pack2.yml	2025-11-01 13:30	1518
+ffactory/stack/docker-compose.apps.social.yml	2025-11-01 15:51	1272
+ffactory/stack/docker-compose.apps.yml	2025-11-01 15:25	1582
+ffactory/stack/docker-compose.behavior.yml	2025-11-01 13:30	418
+ffactory/stack/docker-compose.core.clean.yml	2025-11-01 16:01	1176
+ffactory/stack/docker-compose.core.fixed.yml	2025-11-01 13:30	2086
+ffactory/stack/docker-compose.core.yml	2025-11-01 15:55	2351
+ffactory/stack/docker-compose.db-core.yml	2025-11-01 13:30	574
+ffactory/stack/docker-compose.db-env.yml	2025-11-01 13:30	306
+ffactory/stack/docker-compose.db-fix.yml	2025-11-01 15:52	608
+ffactory/stack/docker-compose.depends.yml	2025-11-01 13:30	423
+ffactory/stack/docker-compose.gpu.yml	2025-11-01 13:30	368
+ffactory/stack/docker-compose.health.yml	2025-11-01 13:30	577
+ffactory/stack/docker-compose.monitoring.yml	2025-11-01 15:53	1134
+ffactory/stack/docker-compose.neo4j-env.yml	2025-11-01 13:30	253
+ffactory/stack/docker-compose.obsv.yml	2025-11-01 13:30	1751
+ffactory/stack/docker-compose.override.yml	2025-11-01 15:20	624
+ffactory/stack/docker-compose.relation.yml	2025-11-01 13:30	414
+ffactory/stack/docker-compose.relationship.yml	2025-11-01 15:52	0
+ffactory/stack/docker-compose.social.yml	2025-11-01 13:30	766
+ffactory/stack/docker-compose.ultimate.yml	2025-11-01 15:55	13142
+ffactory/stack/docker-compose.yml	2025-11-01 13:30	2153
+ffactory/stack/monitoring/prometheus.yml	2025-11-01 15:53	133
+ffactory/stack/nginx.gateway.conf	2025-11-01 09:21	907
+ffactory/stack/overrides/health.autofix.yml	2025-10-30 08:22	1033
+ffactory/stack/prometheus.yml	2025-11-01 03:02	289
+gateway/gateway.py	2025-11-10 18:45	1338
+health/health.py	2025-11-10 18:45	617
+integrations/common_bot_base.py	2025-11-10 12:11	1803
+integrations/conscious_bot.py	2025-11-10 12:11	835
+integrations/smartfactory_bot.py	2025-11-10 12:11	513
+integrations/smartfrind_bot.py	2025-11-10 18:30	1357
+integrations/smartfrind_bot_v2.py	2025-11-10 12:11	7906
+integrations/telegram_audit_bot.py	2025-11-10 12:11	728
+integrations/telegram_bot.py	2025-11-10 18:33	5164
+mypy.ini	2025-11-08 08:39	82
+ops/__init__.py	2025-11-10 17:36	0
+ops/config.yaml	2025-11-08 11:10	1089
+ops/health_gate.py	2025-11-10 17:36	152
+ops/spider_config.yaml	2025-11-08 11:10	546
+ops/spider_config_complete.yaml	2025-11-08 09:42	810
+ops/spider_config_optimized.yaml	2025-11-08 10:11	720
+ops/unified_config.yaml	2025-11-08 10:13	510
+outputs/collected/أرشيف 5/Copy of app/api.py	2025-11-07 06:37	7053
+outputs/collected/أرشيف 5/Copy of app/api/main.py	2025-11-07 06:39	1142
+outputs/collected/أرشيف 5/Copy of app/asgi_cma_proxy.py	2025-11-07 06:37	1919
+outputs/collected/أرشيف 5/Copy of app/asgi_gateway.py	2025-11-07 06:37	2176
+outputs/collected/أرشيف 5/Copy of app/asgi_main.py	2025-11-07 06:39	326
+outputs/collected/أرشيف 5/Copy of app/asgi_safe.py	2025-11-07 06:37	232
+outputs/collected/أرشيف 5/Copy of app/bin/envwatch.py	2025-11-07 06:37	508
+outputs/collected/أرشيف 5/Copy of app/bin/reflector.py	2025-11-07 06:37	828
+outputs/collected/أرشيف 5/Copy of app/bot.py	2025-11-07 06:39	3780
+outputs/collected/أرشيف 5/Copy of app/core.py	2025-11-07 06:37	7492
+outputs/collected/أرشيف 5/Copy of app/healthcheck.py	2025-11-07 06:39	381
+outputs/collected/أرشيف 5/Copy of app/memory_store.py	2025-11-07 06:37	9656
+outputs/collected/أرشيف 5/Copy of app/monitor.py	2025-11-07 06:39	1193
+outputs/collected/أرشيف 5/Copy of app/persistent_memory.py	2025-11-07 06:39	6273
+outputs/collected/أرشيف 5/Copy of app/run_api.sh	2025-11-07 06:39	91
+outputs/collected/أرشيف 5/Copy of app/smartfrind/__init__.py	2025-11-07 06:38	13
+outputs/collected/أرشيف 5/Copy of app/smartfrind/admin_dashboard.py	2025-11-07 06:38	2940
+outputs/collected/أرشيف 5/Copy of app/smartfrind/advanced_gateway.py	2025-11-07 06:39	1374
+outputs/collected/أرشيف 5/Copy of app/smartfrind/advanced_memory.py	2025-11-07 06:38	9467
+outputs/collected/أرشيف 5/Copy of app/smartfrind/ai_model.py	2025-11-07 06:39	2302
+outputs/collected/أرشيف 5/Copy of app/smartfrind/api.py	2025-11-07 06:38	3598
+outputs/collected/أرشيف 5/Copy of app/smartfrind/api_unified.py	2025-11-07 06:39	3965
+outputs/collected/أرشيف 5/Copy of app/smartfrind/api_v31.py	2025-11-07 06:38	5532
+outputs/collected/أرشيف 5/Copy of app/smartfrind/asgi.py	2025-11-07 06:38	511
+outputs/collected/أرشيف 5/Copy of app/smartfrind/bot.py	2025-11-07 06:39	993
+outputs/collected/أرشيف 5/Copy of app/smartfrind/cleaner.py	2025-11-07 06:38	568
+outputs/collected/أرشيف 5/Copy of app/smartfrind/compat_proxy.py	2025-11-07 06:38	1161
+outputs/collected/أرشيف 5/Copy of app/smartfrind/config.py	2025-11-07 06:38	345
+outputs/collected/أرشيف 5/Copy of app/smartfrind/config_unified.py	2025-11-07 06:39	935
+outputs/collected/أرشيف 5/Copy of app/smartfrind/core.py	2025-11-07 06:38	1578
+outputs/collected/أرشيف 5/Copy of app/smartfrind/core_stub.py	2025-11-07 06:38	296
+outputs/collected/أرشيف 5/Copy of app/smartfrind/db.py	2025-11-07 06:37	742
+outputs/collected/أرشيف 5/Copy of app/smartfrind/enhanced_gateway.py	2025-11-07 06:38	832
+outputs/collected/أرشيف 5/Copy of app/smartfrind/enhanced_memory_fixed.py	2025-11-07 06:38	9465
+outputs/collected/أرشيف 5/Copy of app/smartfrind/envmap.py	2025-11-07 06:39	1028
+outputs/collected/أرشيف 5/Copy of app/smartfrind/etl.py	2025-11-07 06:38	1090
+outputs/collected/أرشيف 5/Copy of app/smartfrind/exec_agent.py	2025-11-07 06:39	2846
+outputs/collected/أرشيف 5/Copy of app/smartfrind/execsafe.py	2025-11-07 06:38	550
+outputs/collected/أرشيف 5/Copy of app/smartfrind/fetcher.py	2025-11-07 06:37	357
+outputs/collected/أرشيف 5/Copy of app/smartfrind/gateway.py	2025-11-07 06:38	8121
+outputs/collected/أرشيف 5/Copy of app/smartfrind/gateway_complete.py	2025-11-07 06:39	5118
+outputs/collected/أرشيف 5/Copy of app/smartfrind/gateway_enhanced.py	2025-11-07 06:38	3206
+outputs/collected/أرشيف 5/Copy of app/smartfrind/gateway_secure.py	2025-11-07 06:37	8299
+outputs/collected/أرشيف 5/Copy of app/smartfrind/gateway_simple.py	2025-11-07 06:39	3784
+outputs/collected/أرشيف 5/Copy of app/smartfrind/gateway_with_memory.py	2025-11-07 06:39	1645
+outputs/collected/أرشيف 5/Copy of app/smartfrind/health.py	2025-11-07 06:38	300
+outputs/collected/أرشيف 5/Copy of app/smartfrind/importer.py	2025-11-07 06:37	2289
+outputs/collected/أرشيف 5/Copy of app/smartfrind/ingest.py	2025-11-07 06:38	1286
+outputs/collected/أرشيف 5/Copy of app/smartfrind/ivs.py	2025-11-07 06:37	1861
+outputs/collected/أرشيف 5/Copy of app/smartfrind/learn.py	2025-11-07 06:37	855
+outputs/collected/أرشيف 5/Copy of app/smartfrind/learning_v31.py	2025-11-07 06:37	5664
+outputs/collected/أرشيف 5/Copy of app/smartfrind/llm.py	2025-11-07 06:38	1029
+outputs/collected/أرشيف 5/Copy of app/smartfrind/llm_provider.py	2025-11-07 06:39	7625
+outputs/collected/أرشيف 5/Copy of app/smartfrind/logging_conf.py	2025-11-07 06:39	952
+outputs/collected/أرشيف 5/Copy of app/smartfrind/logging_conf_fixed.py	2025-11-07 06:39	1259
+outputs/collected/أرشيف 5/Copy of app/smartfrind/logic.py	2025-11-07 06:38	1958
+outputs/collected/أرشيف 5/Copy of app/smartfrind/memory.py	2025-11-07 06:38	940
+outputs/collected/أرشيف 5/Copy of app/smartfrind/memory_api.py	2025-11-07 06:37	530
+outputs/collected/أرشيف 5/Copy of app/smartfrind/memory_limiter.py	2025-11-07 06:37	1819
+outputs/collected/أرشيف 5/Copy of app/smartfrind/memory_store.py	2025-11-07 06:38	884
+outputs/collected/أرشيف 5/Copy of app/smartfrind/memory_system.py	2025-11-07 06:38	3240
+outputs/collected/أرشيف 5/Copy of app/smartfrind/memory_v31.py	2025-11-07 06:38	5651
+outputs/collected/أرشيف 5/Copy of app/smartfrind/mems.py	2025-11-07 06:38	1316
+outputs/collected/أرشيف 5/Copy of app/smartfrind/metrics.py	2025-11-07 06:37	303
+outputs/collected/أرشيف 5/Copy of app/smartfrind/minimal_gateway.py	2025-11-07 06:39	330
+outputs/collected/أرشيف 5/Copy of app/smartfrind/models.py	2025-11-07 06:38	1418
+outputs/collected/أرشيف 5/Copy of app/smartfrind/modules/awareness.py	2025-11-07 06:37	850
+outputs/collected/أرشيف 5/Copy of app/smartfrind/modules/cognition.py	2025-11-07 06:37	501
+outputs/collected/أرشيف 5/Copy of app/smartfrind/modules/short_memory.py	2025-11-07 06:37	356
+outputs/collected/أرشيف 5/Copy of app/smartfrind/monitor.py	2025-11-07 06:39	4926
+outputs/collected/أرشيف 5/Copy of app/smartfrind/online_learner.py	2025-11-07 06:39	425
+outputs/collected/أرشيف 5/Copy of app/smartfrind/rag.py	2025-11-07 06:38	661
+outputs/collected/أرشيف 5/Copy of app/smartfrind/rag_fix.py	2025-11-07 06:37	3325
+outputs/collected/أرشيف 5/Copy of app/smartfrind/reflector.py	2025-11-07 06:38	689
+outputs/collected/أرشيف 5/Copy of app/smartfrind/retrieve.py	2025-11-07 06:37	1941
+outputs/collected/أرشيف 5/Copy of app/smartfrind/router.py	2025-11-07 06:39	2150
+outputs/collected/أرشيف 5/Copy of app/smartfrind/runner_service.py	2025-11-07 06:37	814
+outputs/collected/أرشيف 5/Copy of app/smartfrind/sandbox.py	2025-11-07 06:38	883
+outputs/collected/أرشيف 5/Copy of app/smartfrind/security.py	2025-11-07 06:37	1701
+outputs/collected/أرشيف 5/Copy of app/smartfrind/semantic.py	2025-11-07 06:38	1400
+outputs/collected/أرشيف 5/Copy of app/smartfrind/simple_gateway.py	2025-11-07 06:37	833
+outputs/collected/أرشيف 5/Copy of app/smartfrind/simple_memory.py	2025-11-07 06:39	5922
+outputs/collected/أرشيف 5/Copy of app/smartfrind/skill_router.py	2025-11-07 06:38	1247
+outputs/collected/أرشيف 5/Copy of app/smartfrind/smart_memory.py	2025-11-07 06:38	1502
+outputs/collected/أرشيف 5/Copy of app/smartfrind/smartfrind_app.py	2025-11-07 06:38	4439
+outputs/collected/أرشيف 5/Copy of app/smartfrind/start_unified.py	2025-11-07 06:39	541
+outputs/collected/أرشيف 5/Copy of app/smartfrind/state.py	2025-11-07 06:38	1195
+outputs/collected/أرشيف 5/Copy of app/smartfrind/telebot.py	2025-11-07 06:38	3578
+outputs/collected/أرشيف 5/Copy of app/smartfrind/trainer.py	2025-11-07 06:38	1014
+outputs/collected/أرشيف 5/Copy of app/smartfrind/unified_ai.py	2025-11-07 06:38	751
+outputs/collected/أرشيف 5/Copy of app/smartfrind/vector.py	2025-11-07 06:39	1172
+outputs/collected/أرشيف 5/Copy of app/smartfrind/vector_store.py	2025-11-07 06:39	734
+outputs/collected/أرشيف 5/Copy of app/smartfrind/web_client.py	2025-11-07 06:39	497
+outputs/collected/أرشيف 5/Copy of app/smartfrind/web_rag.py	2025-11-07 06:39	1140
+outputs/collected/أرشيف 5/Copy of app/smartfrind_api.py	2025-11-07 06:37	1579
+outputs/collected/أرشيف 5/Copy of app/smartfrind_bot.py	2025-11-07 06:37	1437
+outputs/collected/أرشيف 5/learner/net_learner.py	2025-11-07 06:38	8062
+outputs/collected/أرشيف 5/qa_sidecar.py	2025-11-07 06:37	3767
+outputs/collected/أرشيف 5/run.sh	2025-11-07 06:38	441
+outputs/collected/أرشيف 4/Copy of Copy of sf_ultimate_integration.sh	2025-11-04 02:35	27588
+outputs/collected/أرشيف 4/Copy of Copy of smartfriend_factory.py	2025-11-04 02:33	24189
+outputs/collected/أرشيف 4/Copy of app.py	2025-11-04 02:32	800
+outputs/collected/أرشيف 4/Copy of bin/bot-singleton.sh	2025-11-04 02:40	306
+outputs/collected/أرشيف 4/Copy of bin/health.sh	2025-11-04 02:40	543
+outputs/collected/أرشيف 4/Copy of bin/kill-bot-dupes.sh	2025-11-04 02:40	146
+outputs/collected/أرشيف 4/Copy of bin/migrate_db.py	2025-11-04 02:40	2899
+outputs/collected/أرشيف 4/Copy of bin/sem_migrate.py	2025-11-04 02:40	453
+outputs/collected/أرشيف 4/Copy of bin/smartfrind-backup.sh	2025-11-04 02:40	971
+outputs/collected/أرشيف 4/Copy of bin/smartfrind-guard.sh	2025-11-04 02:40	614
+outputs/collected/أرشيف 4/Copy of bin/token-keeper.sh	2025-11-04 02:40	622
+outputs/collected/أرشيف 4/Copy of sf_all_in_one_ultimate.sh	2025-11-04 02:35	21909
+outputs/collected/أرشيف 4/Copy of sf_finish_all.sh	2025-11-04 02:35	12152
+outputs/collected/أرشيف 4/Copy of sf_fix_live_100.sh	2025-11-04 02:35	9222
+outputs/collected/أرشيف 4/Copy of sf_mem_llm_integrate.sh	2025-11-04 02:27	10449
+outputs/collected/أرشيف 4/Copy of sf_token_keeper_patch.sh	2025-11-04 02:35	3340
+outputs/collected/أرشيف 4/Copy of sf_ultimate_integration.sh	2025-11-04 02:27	27588
+outputs/collected/أرشيف 4/Copy of sf_update_integrate_all_final.sh	2025-11-04 02:35	18752
+outputs/collected/أرشيف 4/Copy of smart_friend_v26_complete.py	2025-11-04 02:32	26851
+outputs/collected/أرشيف 4/Copy of smartfriend_factory.py	2025-11-04 02:32	24189
+outputs/collected/أرشيف 4/Copy of smartfrind_delta_fix.sh	2025-11-04 02:34	3436
+outputs/collected/أرشيف 4/Copy of smartfrind_fixpack.sh	2025-11-04 02:34	5312
+outputs/collected/أرشيف 4/Copy of smartfrind_reconcile.sh	2025-11-04 02:35	3970
+outputs/collected/أرشيف 4/__MACOSX/Copy of bin/._bot-singleton.sh	2025-11-04 02:40	212
+outputs/collected/أرشيف 4/__MACOSX/Copy of bin/._health.sh	2025-11-04 02:40	212
+outputs/collected/أرشيف 4/__MACOSX/Copy of bin/._kill-bot-dupes.sh	2025-11-04 02:40	212
+outputs/collected/أرشيف 4/__MACOSX/Copy of bin/._migrate_db.py	2025-11-04 02:40	212
+outputs/collected/أرشيف 4/__MACOSX/Copy of bin/._sem_migrate.py	2025-11-04 02:40	212
+outputs/collected/أرشيف 4/__MACOSX/Copy of bin/._smartfrind-backup.sh	2025-11-04 02:40	212
+outputs/collected/أرشيف 4/__MACOSX/Copy of bin/._smartfrind-guard.sh	2025-11-04 02:40	212
+outputs/collected/أرشيف 4/__MACOSX/Copy of bin/._token-keeper.sh	2025-11-04 02:40	212
+outputs/collected/أرشيف 4/__MACOSX/app/._api.py	2025-11-04 02:41	212
+outputs/collected/أرشيف 4/__MACOSX/app/._bot.py	2025-11-04 02:42	212
+outputs/collected/أرشيف 4/__MACOSX/app/._core.py	2025-11-04 02:41	212
+outputs/collected/أرشيف 4/__MACOSX/app/._healthcheck.py	2025-11-04 02:42	212
+outputs/collected/أرشيف 4/__MACOSX/app/._memory_store.py	2025-11-04 02:41	212
+outputs/collected/أرشيف 4/__MACOSX/app/._monitor.py	2025-11-04 02:42	212
+outputs/collected/أرشيف 4/__MACOSX/app/._persistent_memory.py	2025-11-04 02:42	212
+outputs/collected/أرشيف 4/__MACOSX/app/._run_api.sh	2025-11-04 02:42	212
+outputs/collected/أرشيف 4/__MACOSX/app/._smartfrind_api.py	2025-11-04 02:41	212
+outputs/collected/أرشيف 4/__MACOSX/app/._smartfrind_bot.py	2025-11-04 02:41	212
+outputs/collected/أرشيف 4/__MACOSX/app/smartfrind/.___init__.py	2025-11-04 02:41	212
+outputs/collected/أرشيف 4/__MACOSX/app/smartfrind/._api.py	2025-11-04 02:41	212
+outputs/collected/أرشيف 4/__MACOSX/app/smartfrind/._bot.py	2025-11-04 02:42	212
+outputs/collected/أرشيف 4/__MACOSX/app/smartfrind/._core.py	2025-11-04 02:41	212
+outputs/collected/أرشيف 4/__MACOSX/app/smartfrind/._db.py	2025-11-04 02:41	212
+outputs/collected/أرشيف 4/__MACOSX/app/smartfrind/._etl.py	2025-11-04 02:41	212
+outputs/collected/أرشيف 4/__MACOSX/app/smartfrind/._health.py	2025-11-04 02:41	212
+outputs/collected/أرشيف 4/__MACOSX/app/smartfrind/._llm_provider.py	2025-11-04 02:42	212
+outputs/collected/أرشيف 4/__MACOSX/app/smartfrind/._logging_conf.py	2025-11-04 02:42	212
+outputs/collected/أرشيف 4/__MACOSX/app/smartfrind/._logic.py	2025-11-04 02:41	212
+outputs/collected/أرشيف 4/__MACOSX/app/smartfrind/._memory.py	2025-11-04 02:41	212
+outputs/collected/أرشيف 4/__MACOSX/app/smartfrind/._models.py	2025-11-04 02:41	212
+outputs/collected/أرشيف 4/__MACOSX/app/smartfrind/._monitor.py	2025-11-04 02:42	212
+outputs/collected/أرشيف 4/__MACOSX/app/smartfrind/._runner_service.py	2025-11-04 02:41	212
+outputs/collected/أرشيف 4/__MACOSX/app/smartfrind/._sandbox.py	2025-11-04 02:41	212
+outputs/collected/أرشيف 4/__MACOSX/app/smartfrind/._security.py	2025-11-04 02:41	212
+outputs/collected/أرشيف 4/__MACOSX/app/smartfrind/._semantic.py	2025-11-04 02:41	212
+outputs/collected/أرشيف 4/__MACOSX/app/smartfrind/._smartfrind_app.py	2025-11-04 02:41	212
+outputs/collected/أرشيف 4/__MACOSX/app/smartfrind/._vector.py	2025-11-04 02:42	212
+outputs/collected/أرشيف 4/__MACOSX/app/smartfrind/modules/._awareness.py	2025-11-04 02:41	212
+outputs/collected/أرشيف 4/__MACOSX/app/smartfrind/modules/._cognition.py	2025-11-04 02:41	212
+outputs/collected/أرشيف 4/__MACOSX/app/smartfrind/modules/._short_memory.py	2025-11-04 02:41	212
+outputs/collected/أرشيف 4/app.py	2025-11-04 02:31	800
+outputs/collected/أرشيف 4/app/api.py	2025-11-04 02:41	7053
+outputs/collected/أرشيف 4/app/bot.py	2025-11-04 02:42	3780
+outputs/collected/أرشيف 4/app/core.py	2025-11-04 02:41	7492
+outputs/collected/أرشيف 4/app/healthcheck.py	2025-11-04 02:42	381
+outputs/collected/أرشيف 4/app/memory_store.py	2025-11-04 02:41	9656
+outputs/collected/أرشيف 4/app/monitor.py	2025-11-04 02:42	1193
+outputs/collected/أرشيف 4/app/persistent_memory.py	2025-11-04 02:42	6273
+outputs/collected/أرشيف 4/app/run_api.sh	2025-11-04 02:42	91
+outputs/collected/أرشيف 4/app/smartfrind/__init__.py	2025-11-04 02:41	60
+outputs/collected/أرشيف 4/app/smartfrind/api.py	2025-11-04 02:41	4828
+outputs/collected/أرشيف 4/app/smartfrind/bot.py	2025-11-04 02:42	993
+outputs/collected/أرشيف 4/app/smartfrind/core.py	2025-11-04 02:41	2526
+outputs/collected/أرشيف 4/app/smartfrind/db.py	2025-11-04 02:41	790
+outputs/collected/أرشيف 4/app/smartfrind/etl.py	2025-11-04 02:41	1090
+outputs/collected/أرشيف 4/app/smartfrind/health.py	2025-11-04 02:41	300
+outputs/collected/أرشيف 4/app/smartfrind/llm_provider.py	2025-11-04 02:42	7625
+outputs/collected/أرشيف 4/app/smartfrind/logging_conf.py	2025-11-04 02:42	618
+outputs/collected/أرشيف 4/app/smartfrind/logic.py	2025-11-04 02:41	1958
+outputs/collected/أرشيف 4/app/smartfrind/memory.py	2025-11-04 02:41	4089
+outputs/collected/أرشيف 4/app/smartfrind/models.py	2025-11-04 02:41	1418
+outputs/collected/أرشيف 4/app/smartfrind/modules/awareness.py	2025-11-04 02:41	850
+outputs/collected/أرشيف 4/app/smartfrind/modules/cognition.py	2025-11-04 02:41	501
+outputs/collected/أرشيف 4/app/smartfrind/modules/short_memory.py	2025-11-04 02:41	356
+outputs/collected/أرشيف 4/app/smartfrind/monitor.py	2025-11-04 02:42	4926
+outputs/collected/أرشيف 4/app/smartfrind/runner_service.py	2025-11-04 02:41	776
+outputs/collected/أرشيف 4/app/smartfrind/sandbox.py	2025-11-04 02:41	931
+outputs/collected/أرشيف 4/app/smartfrind/security.py	2025-11-04 02:41	1701
+outputs/collected/أرشيف 4/app/smartfrind/semantic.py	2025-11-04 02:41	1400
+outputs/collected/أرشيف 4/app/smartfrind/smartfrind_app.py	2025-11-04 02:41	4439
+outputs/collected/أرشيف 4/app/smartfrind/vector.py	2025-11-04 02:42	1172
+outputs/collected/أرشيف 4/app/smartfrind_api.py	2025-11-04 02:41	1579
+outputs/collected/أرشيف 4/app/smartfrind_bot.py	2025-11-04 02:41	1437
+outputs/collected/أرشيف 4/check_smart_friend.py	2025-11-04 02:31	6924
+outputs/collected/أرشيف 4/final_token_fix.sh	2025-11-04 02:32	2334
+outputs/collected/أرشيف 4/final_token_update.sh	2025-11-04 02:33	1174
+outputs/collected/أرشيف 4/fix_permissions_and_token.sh	2025-11-04 02:32	1461
+outputs/collected/أرشيف 4/fix_token_now.sh	2025-11-04 02:32	1019
+outputs/collected/أرشيف 4/memory_manager.py	2025-11-04 02:30	3073
+outputs/collected/أرشيف 4/requirements.final.txt	2025-11-04 02:41	100
+outputs/collected/أرشيف 4/requirements.txt	2025-11-04 02:41	152
+outputs/collected/أرشيف 4/requirements_fixed.txt	2025-11-04 02:40	120
+outputs/collected/أرشيف 4/setup_smartfrind_a2z.sh	2025-11-04 02:34	12052
+outputs/collected/أرشيف 4/setup_smartfrind_all.sh	2025-11-04 02:34	12926
+outputs/collected/أرشيف 4/sf_all_in_one_ultimate.sh	2025-11-04 02:27	21909
+outputs/collected/أرشيف 4/sf_finish_all.sh	2025-11-04 02:27	12152
+outputs/collected/أرشيف 4/sf_fix_live_100.sh	2025-11-04 02:27	9222
+outputs/collected/أرشيف 4/sf_go_live_gate.sh	2025-11-04 02:27	5748
+outputs/collected/أرشيف 4/sf_mem_llm_integrate.sh	2025-11-04 02:26	10449
+outputs/collected/أرشيف 4/sf_token_keeper_fix.sh	2025-11-04 02:32	5639
+outputs/collected/أرشيف 4/sf_token_keeper_patch.sh	2025-11-04 02:32	3340
+outputs/collected/أرشيف 4/sf_ultimate_integration.sh	2025-11-04 02:26	27588
+outputs/collected/أرشيف 4/sf_update_integrate_all_final.sh	2025-11-04 02:27	18752
+outputs/collected/أرشيف 4/smart_friend_full.py	2025-11-04 02:31	68
+outputs/collected/أرشيف 4/smart_friend_v2.py	2025-11-04 02:31	29416
+outputs/collected/أرشيف 4/smart_friend_v26_complete.py	2025-11-04 02:31	26851
+outputs/collected/أرشيف 4/smart_friend_v26_enhanced.py	2025-11-04 02:31	22028
+outputs/collected/أرشيف 4/smart_memory_upgrade.sh	2025-11-04 02:27	51
+outputs/collected/أرشيف 4/smart_spider.py	2025-11-04 02:30	10650
+outputs/collected/أرشيف 4/smartfriend_factory.py	2025-11-04 02:31	24189
+outputs/collected/أرشيف 4/smartfriend_ultimate.py	2025-11-04 02:33	31889
+outputs/collected/أرشيف 4/smartfriend_unified_v8.py	2025-11-04 02:33	48000
+outputs/collected/أرشيف 4/smartfrind-delta.sh	2025-11-04 02:34	791
+outputs/collected/أرشيف 4/smartfrind-setup.sh	2025-11-04 02:34	1431
+outputs/collected/أرشيف 4/smartfrind_check.sh	2025-11-04 02:34	4656
+outputs/collected/أرشيف 4/smartfrind_delta_fix.sh	2025-11-04 02:34	3436
+outputs/collected/أرشيف 4/smartfrind_fix_now.sh	2025-11-04 02:35	3835
+outputs/collected/أرشيف 4/smartfrind_fix_v2.sh	2025-11-04 02:35	4996
+outputs/collected/أرشيف 4/smartfrind_fixpack.sh	2025-11-04 02:34	5312
+outputs/collected/أرشيف 4/smartfrind_hotfix.sh	2025-11-04 02:35	3924
+outputs/collected/أرشيف 4/smartfrind_hotfix_units.sh	2025-11-04 02:35	4475
+outputs/collected/أرشيف 4/smartfrind_reconcile.sh	2025-11-04 02:32	3970
+packages/brain/ai_providers.py	2025-11-09 01:25	6177
+packages/brain/neural_enhancement.py	2025-11-09 01:35	7513
+packages/ingest/__init__.py	2025-11-08 11:07	240
+packages/ingest/content_promoter.py	2025-11-08 11:07	5930
+packages/ingest/spider_core.py	2025-11-08 11:07	7152
+packages/ingest/spider_merge.py	2025-11-09 00:27	2008
+packages/memory/memory_manager.py	2025-11-08 11:07	6650
+packages/search/hybrid_search.py	2025-11-09 01:35	2571
+packages/utils/monitor.py	2025-11-08 11:13	9348
+packages/utils/rate_limit.py	2025-11-08 23:59	1346
+policy.yaml	2025-11-04 07:59	264
+pyproject.toml	2025-11-08 08:39	493
+requirements.final.txt	2025-11-03 10:55	100
+requirements.txt	2025-11-04 08:42	140
+requirements_fixed.txt	2025-11-03 08:58	120
+requirements_lock.txt	2025-11-09 07:32	135
+ruff.toml	2025-11-08 08:39	42
+scripts/backup.sh	2025-11-08 11:16	588
+scripts/monitor.sh	2025-11-08 11:16	913
+scripts/run_unified_api.sh	2025-11-08 10:13	1020
+scripts/sf_code_indexer.py	2025-11-08 09:23	3252
+scripts/start_cognitive_system.sh	2025-11-09 03:29	768
+scripts/test_unified.sh	2025-11-08 10:13	762
+smartfriend-suite-backup-20251109-025421/Makefile	2025-11-09 02:54	493
+smartfriend-suite-backup-20251109-025421/data/spider_shards/worker0.yaml	2025-11-09 02:54	623
+smartfriend-suite-backup-20251109-025421/data/spider_shards/worker1.yaml	2025-11-09 02:54	626
+smartfriend-suite-backup-20251109-025421/data/spider_shards/worker2.yaml	2025-11-09 02:54	621
+smartfriend-suite-backup-20251109-025421/data/spider_shards/worker3.yaml	2025-11-09 02:54	621
+smartfriend-suite-backup-20251109-025421/data/spider_shards/worker4.yaml	2025-11-09 02:54	621
+smartfriend-suite-backup-20251109-025421/data/spider_shards/worker5.yaml	2025-11-09 02:54	621
+smartfriend-suite-backup-20251109-025421/data/spider_shards/worker_0.yaml	2025-11-09 02:54	467
+smartfriend-suite-backup-20251109-025421/data/spider_shards/worker_1.yaml	2025-11-09 02:54	470
+smartfriend-suite-backup-20251109-025421/data/spider_shards/worker_2.yaml	2025-11-09 02:54	570
+smartfriend-suite-backup-20251109-025421/data/spider_shards/worker_3.yaml	2025-11-09 02:54	561
+smartfriend-suite-backup-20251109-025421/data/spider_shards/worker_4.yaml	2025-11-09 02:54	566
+smartfriend-suite-backup-20251109-025421/data/spider_shards/worker_5.yaml	2025-11-09 02:54	566
+smartfriend-suite-backup-20251109-025421/mypy.ini	2025-11-09 02:54	82
+smartfriend-suite-backup-20251109-025421/ops/config.yaml	2025-11-09 02:54	1089
+smartfriend-suite-backup-20251109-025421/ops/spider_config.yaml	2025-11-09 02:54	546
+smartfriend-suite-backup-20251109-025421/ops/spider_config_complete.yaml	2025-11-09 02:54	810
+smartfriend-suite-backup-20251109-025421/ops/spider_config_optimized.yaml	2025-11-09 02:54	720
+smartfriend-suite-backup-20251109-025421/ops/unified_config.yaml	2025-11-09 02:54	510
+smartfriend-suite-backup-20251109-025421/pyproject.toml	2025-11-09 02:54	493
+smartfriend-suite-backup-20251109-025421/ruff.toml	2025-11-09 02:54	42
+smartfriend-suite-backup/Makefile	2025-11-09 02:52	493
+smartfriend-suite-backup/data/spider_shards/worker0.yaml	2025-11-09 02:52	623
+smartfriend-suite-backup/data/spider_shards/worker1.yaml	2025-11-09 02:52	626
+smartfriend-suite-backup/data/spider_shards/worker2.yaml	2025-11-09 02:52	621
+smartfriend-suite-backup/data/spider_shards/worker3.yaml	2025-11-09 02:52	621
+smartfriend-suite-backup/data/spider_shards/worker4.yaml	2025-11-09 02:52	621
+smartfriend-suite-backup/data/spider_shards/worker5.yaml	2025-11-09 02:52	621
+smartfriend-suite-backup/data/spider_shards/worker_0.yaml	2025-11-09 02:52	467
+smartfriend-suite-backup/data/spider_shards/worker_1.yaml	2025-11-09 02:52	470
+smartfriend-suite-backup/data/spider_shards/worker_2.yaml	2025-11-09 02:52	570
+smartfriend-suite-backup/data/spider_shards/worker_3.yaml	2025-11-09 02:52	561
+smartfriend-suite-backup/data/spider_shards/worker_4.yaml	2025-11-09 02:52	566
+smartfriend-suite-backup/data/spider_shards/worker_5.yaml	2025-11-09 02:52	566
+smartfriend-suite-backup/mypy.ini	2025-11-09 02:52	82
+smartfriend-suite-backup/ops/config.yaml	2025-11-09 02:52	1089
+smartfriend-suite-backup/ops/spider_config.yaml	2025-11-09 02:52	546
+smartfriend-suite-backup/ops/spider_config_complete.yaml	2025-11-09 02:52	810
+smartfriend-suite-backup/ops/spider_config_optimized.yaml	2025-11-09 02:52	720
+smartfriend-suite-backup/ops/unified_config.yaml	2025-11-09 02:52	510
+smartfriend-suite-backup/pyproject.toml	2025-11-09 02:52	493
+smartfriend-suite-backup/ruff.toml	2025-11-09 02:52	42
+smartfriend-suite/Makefile	2025-11-08 08:56	493
+smartfriend-suite/data/spider_shards/worker0.yaml	2025-11-08 09:07	623
+smartfriend-suite/data/spider_shards/worker1.yaml	2025-11-08 09:07	626
+smartfriend-suite/data/spider_shards/worker2.yaml	2025-11-08 09:07	621
+smartfriend-suite/data/spider_shards/worker3.yaml	2025-11-08 09:07	621
+smartfriend-suite/data/spider_shards/worker4.yaml	2025-11-08 09:07	621
+smartfriend-suite/data/spider_shards/worker5.yaml	2025-11-08 09:07	621
+smartfriend-suite/data/spider_shards/worker_0.yaml	2025-11-08 10:35	467
+smartfriend-suite/data/spider_shards/worker_1.yaml	2025-11-08 10:35	470
+smartfriend-suite/data/spider_shards/worker_2.yaml	2025-11-08 09:48	570
+smartfriend-suite/data/spider_shards/worker_3.yaml	2025-11-08 09:48	561
+smartfriend-suite/data/spider_shards/worker_4.yaml	2025-11-08 09:48	566
+smartfriend-suite/data/spider_shards/worker_5.yaml	2025-11-08 09:48	566
+smartfriend-suite/engineering_seed/.ruff.toml	2025-11-09 04:32	82
+smartfriend-suite/engineering_seed/mypy.ini	2025-11-09 04:32	132
+smartfriend-suite/engineering_seed/pytest.ini	2025-11-09 04:32	52
+smartfriend-suite/mypy.ini	2025-11-08 08:39	82
+smartfriend-suite/ops/config.yaml	2025-11-08 11:10	1089
+smartfriend-suite/ops/spider_config.yaml	2025-11-08 11:10	546
+smartfriend-suite/ops/spider_config_complete.yaml	2025-11-08 09:42	810
+smartfriend-suite/ops/spider_config_optimized.yaml	2025-11-08 10:11	720
+smartfriend-suite/ops/unified_config.yaml	2025-11-08 10:13	510
+smartfriend-suite/pyproject.toml	2025-11-08 08:39	493
+smartfriend-suite/requirements_lock.txt	2025-11-09 07:32	135
+smartfriend-suite/ruff.toml	2025-11-08 08:39	42
+smartfrind/policy.yaml	2025-11-04 07:59	264
+smartfrind/requirements.final.txt	2025-11-03 10:55	100
+smartfrind/requirements.txt	2025-11-04 08:42	140
+smartfrind/requirements_fixed.txt	2025-11-03 08:58	120
+smartfrind/web/docker-compose.yml	2025-11-04 08:41	386
+stack/advanced-forensics/Dockerfile	2025-11-01 13:30	692
+stack/advanced-forensics/requirements.txt	2025-10-30 10:02	111
+stack/broken_backup/docker-compose.entrypoint.yml	2025-11-01 05:25	10376
+stack/broken_backup/docker-compose.health.yml	2025-11-01 05:25	718
+stack/broken_backup/health.autofix.yml	2025-10-30 08:22	1033
+stack/broken_backup/prometheus.yml	2025-11-01 15:53	133
+stack/correlation-engine/Dockerfile	2025-11-01 13:30	382
+stack/correlation-engine/requirements.txt	2025-10-30 10:17	59
+stack/docker-compose.ai.yml	2025-11-01 15:53	1427
+stack/docker-compose.apps-ext.yml	2025-11-01 13:30	1256
+stack/docker-compose.apps.auto.yml	2025-11-01 13:30	1111
+stack/docker-compose.apps.ext.clean.yml	2025-11-01 16:01	1239
+stack/docker-compose.apps.ext.yml	2025-11-01 16:02	1331
+stack/docker-compose.apps.ext2.yml	2025-11-01 13:30	1222
+stack/docker-compose.apps.ext4.yml	2025-11-01 13:30	1116
+stack/docker-compose.apps.links.yml	2025-11-01 15:51	757
+stack/docker-compose.apps.pack2.yml	2025-11-01 13:30	1518
+stack/docker-compose.apps.yml	2025-11-01 15:25	1582
+stack/docker-compose.behavior.yml	2025-11-01 13:30	418
+stack/docker-compose.core.clean.yml	2025-11-01 16:01	1176
+stack/docker-compose.core.fixed.yml	2025-11-01 13:30	2086
+stack/docker-compose.core.yml	2025-11-11 06:42	1908
+stack/docker-compose.db-core.yml	2025-11-01 13:30	574
+stack/docker-compose.monitoring.yml	2025-11-01 15:53	1134
+stack/docker-compose.obsv.yml	2025-11-01 13:30	1751
+stack/docker-compose.relation.yml	2025-11-01 13:30	414
+stack/docker-compose.social.yml	2025-11-01 13:30	766
+stack/docker-compose.ultimate.yml	2025-11-12 08:07	14109
+stack/docker-compose.yml	2025-11-01 13:30	2153
+stack/nginx.gateway.conf	2025-11-01 09:21	907
+staging_skills/reverse_text.py	2025-11-09 04:27	368
+staging_skills/tests/test_reverse_text.py	2025-11-09 04:27	249
+staging_skills/tests/test_uppercase.py	2025-11-09 04:32	248
+staging_skills/uppercase.py	2025-11-09 04:32	396
+start_hybrid_system.sh	2025-11-09 00:57	2260
+tools/init_engineering_kb.py	2025-11-09 04:25	2361
+tools/monitor.sh	2025-11-09 04:29	738
+tools/self_dev.py	2025-11-09 04:35	2698
+web/docker-compose.yml	2025-11-04 08:41	386

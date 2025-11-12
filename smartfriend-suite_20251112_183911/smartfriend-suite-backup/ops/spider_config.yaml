@@ -1,0 +1,27 @@
+name: "smartfriend_spider_v2"
+version: "2.0.0"
+
+seeds:
+  - "https://fastapi.tiangolo.com"
+  - "https://docs.python.org"
+  - "https://pypi.org"
+  - "https://github.com"
+  - "https://stackoverflow.com"
+
+allowed_domains:
+  - "fastapi.tiangolo.com"
+  - "docs.python.org"
+  - "pypi.org"
+  - "github.com"
+  - "stackoverflow.com"
+
+limits:
+  max_depth: 2
+  max_pages: 200
+  delay: 1.0
+
+user_agent: "SmartFriend-Bot/2.0 (+https://github.com/smartfriend)"
+
+filters:
+  exclude_extensions: [".pdf", ".jpg", ".png", ".zip"]
+  exclude_params: ["utm_", "ref="]

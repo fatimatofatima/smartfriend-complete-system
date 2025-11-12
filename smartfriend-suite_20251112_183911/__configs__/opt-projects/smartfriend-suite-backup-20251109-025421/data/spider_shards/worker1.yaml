@@ -1,0 +1,26 @@
+suite_root: /opt/smartfriend-suite
+data_dir: /opt/smartfriend-suite/data
+db_path: /opt/smartfriend-suite/data/spider_shards/worker1.db
+
+user_agent: "SmartFriendSpider/0.1"
+rate_limit_per_sec: 1.0
+timeout_sec: 15
+max_depth: 2
+max_pages: 200
+follow_same_domain_only: true
+respect_robots: true
+
+seeds:
+  - "https://fastapi.tiangolo.com/"
+
+allow_domains:
+  - "docs.python.org"
+  - "fastapi.tiangolo.com"
+
+include_patterns: []
+exclude_patterns: ["\\.zip$", "\\.tar\\.gz$", "\\.(png|jpg|jpeg|gif)$"]
+
+# مفاتيح مُسطّحة بدل promote:{...}
+promote_min_chars: 400
+promote_dedupe_by_hash: true
+promote_dedupe_by_url: true

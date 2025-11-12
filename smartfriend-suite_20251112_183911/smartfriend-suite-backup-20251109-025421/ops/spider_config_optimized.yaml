@@ -1,0 +1,26 @@
+suite_root: /opt/smartfriend-suite
+data_dir: /opt/smartfriend-suite/data
+db_path: /opt/smartfriend-suite/data/smartfriend_unified.db
+
+user_agent: "SmartFriendSpider/1.0 (compatible; research bot)"
+rate_limit_per_sec: 0.5  # تقليل المعدل لتجنب الحظر
+timeout_sec: 20          # زيادة المهلة
+max_depth: 2
+max_pages: 150           # تقليل الحد الأقصى
+follow_same_domain_only: true
+respect_robots: true
+
+seeds:
+  - "https://docs.python.org/3/"
+  - "https://fastapi.tiangolo.com/"
+
+allow_domains:
+  - "docs.python.org"
+  - "fastapi.tiangolo.com"
+
+include_patterns: []
+exclude_patterns:
+  - "\\.(zip|tar|gz|rar)$"
+  - "\\.(png|jpg|jpeg|gif|pdf|css|js)$"
+  - "/api/"
+  - "/admin/"

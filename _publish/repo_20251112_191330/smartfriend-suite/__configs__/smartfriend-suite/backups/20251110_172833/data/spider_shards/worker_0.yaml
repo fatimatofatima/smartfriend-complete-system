@@ -1,0 +1,20 @@
+allow_domains:
+- docs.python.org
+- fastapi.tiangolo.com
+data_dir: /opt/smartfriend-suite/data
+db_path: /opt/smartfriend-suite/data/smartfriend_unified.db
+exclude_patterns:
+- \.zip$
+- \.tar\.gz$
+- \.(png|jpg|jpeg|gif|pdf)$
+follow_same_domain_only: true
+include_patterns: []
+max_depth: 2
+max_pages: 200
+rate_limit_per_sec: 1.0
+respect_robots: true
+seeds:
+- https://docs.python.org/3/
+suite_root: /opt/smartfriend-suite
+timeout_sec: 15
+user_agent: SmartFriendSpider/1.0

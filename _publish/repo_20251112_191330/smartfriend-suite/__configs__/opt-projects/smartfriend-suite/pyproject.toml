@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smartfriend-suite"
+version = "0.1.0"
+description = "Unified suite: ffactory + smartfriend + smartfrind + myfrind"
+readme = "docs/README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "fastapi",
+  "uvicorn[standard]",
+  "httpx",
+  "requests",
+  "orjson",
+  "pydantic",
+  "beautifulsoup4",
+  # اختيارية
+  # "faiss-cpu",
+  # "qdrant-client",
+  # "sentence-transformers",
+]

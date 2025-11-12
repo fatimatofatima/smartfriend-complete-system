@@ -1,0 +1,17 @@
+[Unit]
+Description=DeepSeek SmartFriend Factory (optional)
+After=network.target deepseek-api.service
+
+[Service]
+Type=simple
+User=deepseek
+WorkingDirectory=/opt/deepseek
+EnvironmentFile=/opt/deepseek/.env
+ExecStart=/opt/deepseek/venv/bin/python /opt/deepseek/smartfriend_factory.py
+Restart=on-failure
+RestartSec=5
+StandardOutput=append:/opt/deepseek/logs/factory.out.log
+StandardError=append:/opt/deepseek/logs/factory.err.log
+
+[Install]
+WantedBy=multi-user.target

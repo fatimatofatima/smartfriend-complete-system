@@ -1,0 +1,38 @@
+suite_root: /opt/smartfriend-suite
+data_dir: /opt/smartfriend-suite/data
+db_path: /opt/smartfriend-suite/data/smartfriend_unified.db
+
+user_agent: "SmartFriendSpider/1.0"
+rate_limit_per_sec: 1.0
+timeout_sec: 15
+max_depth: 2
+max_pages: 200
+follow_same_domain_only: true
+respect_robots: true
+
+seeds:
+  - "https://docs.python.org/3/"
+  - "https://fastapi.tiangolo.com/"
+  - "https://pypi.org/"
+  - "https://github.com/"
+  - "https://stackoverflow.com/"
+  - "https://realpython.com/"
+
+allow_domains:
+  - "docs.python.org"
+  - "fastapi.tiangolo.com"
+  - "pypi.org"
+  - "github.com"
+  - "stackoverflow.com"
+  - "realpython.com"
+
+include_patterns:
+  - ".*/tutorial/.*"
+  - ".*/guide/.*"
+  - ".*/documentation/.*"
+
+exclude_patterns:
+  - "\\.(zip|tar|gz|rar)$"
+  - "\\.(png|jpg|jpeg|gif|pdf)$"
+  - "/api/"
+  - "/admin/"

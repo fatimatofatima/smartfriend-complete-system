@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+python-telegram-bot==20.8
+aiofiles
+python-multipart
+requests
+python-dotenv

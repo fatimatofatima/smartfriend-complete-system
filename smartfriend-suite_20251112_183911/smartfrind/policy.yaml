@@ -1,0 +1,13 @@
+allowed_tools:
+  - echo
+  - time_now
+  - ping_localhost
+limits:
+  max_answer_tokens: 512
+  max_context_items: 30
+  max_cleanup_days: 365
+guardrails:
+  refuse_external_net: true
+  allow_llm_net: true
+  language: "ar"
+  style: "مختصر/مصطلحات أعمال"

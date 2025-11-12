@@ -1,0 +1,56 @@
+# SmartFriend Suite Configuration v2.0
+system:
+  name: "SmartFriend Unified Suite"
+  version: "2.0.0"
+  environment: "production"
+  
+database:
+  path: "/opt/smartfriend-suite/data/smartfriend_unified.db"
+  backup_path: "/opt/smartfriend-suite/backups"
+  wal_mode: true
+  busy_timeout: 15000
+
+api:
+  host: "127.0.0.1"
+  port: 8210
+  workers: 1
+  log_level: "info"
+  cors_origins: ["http://localhost:3000"]
+
+search:
+  default_limit: 10
+  max_limit: 50
+  hybrid_alpha: 0.7
+  fts_tokenizer: "porter unicode61"
+
+ingest:
+  max_depth: 2
+  max_pages: 200
+  request_delay: 1.0
+  timeout: 30
+  user_agent: "SmartFriend-Bot/2.0"
+
+memory:
+  default_retention_days: 30
+  cleanup_threshold: 0.3
+  max_memories: 1000
+
+logging:
+  level: "INFO"
+  file: "/var/log/smartfriend/smartfriend.log"
+  max_size: "100MB"
+  backup_count: 5
+
+seeds:
+  - "https://fastapi.tiangolo.com"
+  - "https://docs.python.org"
+  - "https://pypi.org"
+  - "https://github.com"
+  - "https://stackoverflow.com"
+
+allowed_domains:
+  - "fastapi.tiangolo.com"
+  - "docs.python.org"
+  - "pypi.org"
+  - "github.com"
+  - "stackoverflow.com"

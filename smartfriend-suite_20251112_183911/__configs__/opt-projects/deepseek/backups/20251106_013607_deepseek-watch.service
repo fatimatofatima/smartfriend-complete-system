@@ -1,0 +1,19 @@
+[Unit]
+Description=DeepSeek lightweight watcher
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/bin/bash -lc '
+  while true; do
+    if ! timeout 3 bash -lc "exec 3<>/dev/tcp/127.0.0.1/8000"; then
+      systemctl try-restart deepseek-api.service || true
+    fi
+    sleep 20
+  done
+'
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
